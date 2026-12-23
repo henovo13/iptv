@@ -1,218 +1,143 @@
 <?xml version="1.0" ?>
-<tv date="20261222090929 +0800">
+<tv date="20261223085414 +0800">
 	<channel id="翡翠台">
 		<display-name lang="zh">翡翠台</display-name>
 	</channel>
-	<programme channel="翡翠台" start="20261222000000 +0800" stop="20261222013500 +0800">
+	<programme channel="翡翠台" start="20261223000000 +0800" stop="20261223013500 +0800">
 		<title lang="zh">东张西望[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222013500 +0800" stop="20261222022000 +0800">
+	<programme channel="翡翠台" start="20261223013500 +0800" stop="20261223022000 +0800">
 		<title lang="zh">流行都市[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222022000 +0800" stop="20261222025000 +0800">
+	<programme channel="翡翠台" start="20261223022000 +0800" stop="20261223025000 +0800">
 		<title lang="zh">家常便饭争霸战[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222025000 +0800" stop="20261222034500 +0800">
-		<title lang="zh">大帅哥#28[粤][PG]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222034500 +0800" stop="20261222041000 +0800">
-		<title lang="zh">依家有喜#13[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222041000 +0800" stop="20261222050000 +0800">
-		<title lang="zh">庆余年2#1[粤/普][PG]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222050000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">是日播映完毕</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222060000 +0800" stop="20261222074000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222074000 +0800" stop="20261222074500 +0800">
-		<title lang="zh">环球新闻档案[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222074500 +0800" stop="20261222081000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222081000 +0800" stop="20261222084000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222084000 +0800" stop="20261222085500 +0800">
-		<title lang="zh">香港早晨[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222085500 +0800" stop="20261222090000 +0800">
-		<title lang="zh">方德证券独家呈现:交易先机[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222090000 +0800" stop="20261222100000 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222100000 +0800" stop="20261222100500 +0800">
-		<title lang="zh">劲歌推介[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222100500 +0800" stop="20261222104000 +0800">
-		<title lang="zh">依家有喜#14[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222104000 +0800" stop="20261222114000 +0800">
-		<title lang="zh">庆余年2#2[粤/普][PG]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222114000 +0800" stop="20261222121500 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 潮流生活志之时尚头条[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222121500 +0800" stop="20261222130000 +0800">
-		<title lang="zh">暖DD‧食平D[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222130000 +0800" stop="20261222132000 +0800">
-		<title lang="zh">午间新闻[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222132000 +0800" stop="20261222141000 +0800">
-		<title lang="zh">流行都市[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222141000 +0800" stop="20261222145000 +0800">
-		<title lang="zh">家常便饭争霸战[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261222145000 +0800" stop="20261222155000 +0800">
+	<programme channel="翡翠台" start="20261223025000 +0800" stop="20261223034500 +0800">
 		<title lang="zh">大帅哥#29[粤][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222155000 +0800" stop="20261222162000 +0800">
+	<programme channel="翡翠台" start="20261223034500 +0800" stop="20261223041000 +0800">
+		<title lang="zh">依家有喜#14[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223041000 +0800" stop="20261223050500 +0800">
+		<title lang="zh">庆余年2#2[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223050500 +0800" stop="20261223060000 +0800">
+		<title lang="zh">美女厨房[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223060000 +0800" stop="20261223074000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223074000 +0800" stop="20261223074500 +0800">
+		<title lang="zh">环球新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223074500 +0800" stop="20261223081000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223081000 +0800" stop="20261223084000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223084000 +0800" stop="20261223085500 +0800">
+		<title lang="zh">香港早晨[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223085500 +0800" stop="20261223090000 +0800">
+		<title lang="zh">方德证券独家呈现:交易先机[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223090000 +0800" stop="20261223100000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223100000 +0800" stop="20261223100500 +0800">
+		<title lang="zh">劲歌推介[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223100500 +0800" stop="20261223104000 +0800">
+		<title lang="zh">依家有喜#15[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223104000 +0800" stop="20261223114000 +0800">
+		<title lang="zh">庆余年2#3[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223114000 +0800" stop="20261223121500 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 潮流生活志之放驾玩一日[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223121500 +0800" stop="20261223130000 +0800">
+		<title lang="zh">暖DD‧食平D[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223130000 +0800" stop="20261223132000 +0800">
+		<title lang="zh">午间新闻[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223132000 +0800" stop="20261223141000 +0800">
+		<title lang="zh">流行都市[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223141000 +0800" stop="20261223145000 +0800">
+		<title lang="zh">滴水不漏拯救队[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223145000 +0800" stop="20261223155000 +0800">
+		<title lang="zh">大帅哥#30[粤][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261223155000 +0800" stop="20261223162000 +0800">
 		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 方德证券独家呈现:交易先机[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222162000 +0800" stop="20261222165000 +0800">
+	<programme channel="翡翠台" start="20261223162000 +0800" stop="20261223165000 +0800">
 		<title lang="zh">樱桃小丸子[粤/日]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222165000 +0800" stop="20261222172000 +0800">
+	<programme channel="翡翠台" start="20261223165000 +0800" stop="20261223172000 +0800">
 		<title lang="zh">Hands Up[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222172000 +0800" stop="20261222175000 +0800">
+	<programme channel="翡翠台" start="20261223172000 +0800" stop="20261223175000 +0800">
 		<title lang="zh">蓝色管弦乐[粤/日]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222175000 +0800" stop="20261222180000 +0800">
+	<programme channel="翡翠台" start="20261223175000 +0800" stop="20261223180000 +0800">
 		<title lang="zh">财经新闻[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222180000 +0800" stop="20261222182500 +0800">
-		<title lang="zh">马百良六宝灵芝呈献:最强生命线[粤] 及 潮流生活志之时尚头条[粤]</title>
+	<programme channel="翡翠台" start="20261223180000 +0800" stop="20261223182500 +0800">
+		<title lang="zh">利嘉阁地产45 周年真盘源特约：今日有楼睇[粤] 及 潮流生活志之放驾玩一日[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222182500 +0800" stop="20261222183000 +0800">
+	<programme channel="翡翠台" start="20261223182500 +0800" stop="20261223183000 +0800">
 		<title lang="zh">新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222183000 +0800" stop="20261222191500 +0800">
+	<programme channel="翡翠台" start="20261223183000 +0800" stop="20261223191500 +0800">
 		<title lang="zh">六点半新闻报道[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222191500 +0800" stop="20261222192000 +0800">
+	<programme channel="翡翠台" start="20261223191500 +0800" stop="20261223192000 +0800">
 		<title lang="zh">世界观[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222192000 +0800" stop="20261222192500 +0800">
+	<programme channel="翡翠台" start="20261223192000 +0800" stop="20261223192500 +0800">
 		<title lang="zh">农本方感冒冲剂呈献:天气报告[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222192500 +0800" stop="20261222193000 +0800">
-		<title lang="zh">湾区零距离[粤]</title>
+	<programme channel="翡翠台" start="20261223192500 +0800" stop="20261223193000 +0800">
+		<title lang="zh">有理说得清[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222193000 +0800" stop="20261222200000 +0800">
-		<title lang="zh">富途证券特约:富途讲美股[粤] 及 东张西望[粤]</title>
+	<programme channel="翡翠台" start="20261223193000 +0800" stop="20261223200000 +0800">
+		<title lang="zh">东张西望[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222200000 +0800" stop="20261222203000 +0800">
-		<title lang="zh">黄道益活络油呈献：爱．回家之三代同糖#95[粤]</title>
+	<programme channel="翡翠台" start="20261223200000 +0800" stop="20261223203000 +0800">
+		<title lang="zh">黄道益活络油呈献：爱．回家之三代同糖#96[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222203000 +0800" stop="20261222213000 +0800">
-		<title lang="zh">G-NiiB 心安晴配方特约 :警是个大佬#7[粤][PG]</title>
+	<programme channel="翡翠台" start="20261223203000 +0800" stop="20261223213000 +0800">
+		<title lang="zh">G-NiiB 心安晴配方特约 :警是个大佬#8[粤][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222213000 +0800" stop="20261222220000 +0800">
+	<programme channel="翡翠台" start="20261223213000 +0800" stop="20261223220000 +0800">
 		<title lang="zh">CreFIT 现金贷呈献：夫妻肺片 第2季[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222220000 +0800" stop="20261222230000 +0800">
-		<title lang="zh">兰香如故#11[粤/普][PG]</title>
+	<programme channel="翡翠台" start="20261223220000 +0800" stop="20261223230000 +0800">
+		<title lang="zh">兰香如故#12[粤/普][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222230000 +0800" stop="20261222231500 +0800">
+	<programme channel="翡翠台" start="20261223230000 +0800" stop="20261223231500 +0800">
 		<title lang="zh">娱乐头条[粤] 及 环球新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222231500 +0800" stop="20261222234500 +0800">
+	<programme channel="翡翠台" start="20261223231500 +0800" stop="20261223234500 +0800">
 		<title lang="zh">晚间新闻[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222234500 +0800" stop="20261222235000 +0800">
+	<programme channel="翡翠台" start="20261223234500 +0800" stop="20261223235000 +0800">
 		<title lang="zh">新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222235000 +0800" stop="20261222235500 +0800">
-		<title lang="zh">农本方感冒冲剂呈献:天气报告[粤] 及 潮流生活志之时尚头条[粤]</title>
+	<programme channel="翡翠台" start="20261223235000 +0800" stop="20261223235500 +0800">
+		<title lang="zh">农本方感冒冲剂呈献:天气报告[粤] 及 潮流生活志之放驾玩一日[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261222235500 +0800" stop="20261223000000 +0800">
-		<title lang="zh">德国GLOBALab 强力护肝素呈献：难兄难弟#17[粤]</title>
+	<programme channel="翡翠台" start="20261223235500 +0800" stop="20261224000000 +0800">
+		<title lang="zh">德国GLOBALab 强力护肝素呈献：难兄难弟#18[粤]</title>
 	</programme>
 	<channel id="CCTV5">
 		<display-name lang="zh">CCTV5</display-name>
 	</channel>
-	<programme channel="CCTV5" start="20261222000500 +0800" stop="20261222010600 +0800">
-		<title lang="zh">实况录像-2026年世界举重锦标赛 4</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222010600 +0800" stop="20261222023600 +0800">
-		<title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 曼联-布伦特福德（4K）</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222023600 +0800" stop="20261222040000 +0800">
-		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第14轮 辽宁本钢—北京首钢</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222040000 +0800" stop="20261222053000 +0800">
-		<title lang="zh">实况录像-2026年世界田联钻石联赛 摩纳哥站</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222053000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">实况录像-2026年射箭世界杯 中国站 1</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222060000 +0800" stop="20261222063000 +0800">
-		<title lang="zh">2026/2027英格兰足球超级联赛-第7轮集锦（4K）</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222063000 +0800" stop="20261222070000 +0800">
-		<title lang="zh">健身动起来</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222070000 +0800" stop="20261222080300 +0800">
-		<title lang="zh">体坛晨报</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222080300 +0800" stop="20261222090100 +0800">
-		<title lang="zh">实况录像-2026/2027赛季单板滑雪世界杯 奥地利因斯布鲁克站 大跳台</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222090100 +0800" stop="20261222103100 +0800">
-		<title lang="zh">国际足球赛场-26-27赛季英超联赛第16轮 曼城—赫尔城（4K）</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222103100 +0800" stop="20261222115500 +0800">
-		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 浙江稠州金租—山西汾酒</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222115500 +0800" stop="20261222120000 +0800">
-		<title lang="zh">健身动起来</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222120000 +0800" stop="20261222123500 +0800">
-		<title lang="zh">体坛快讯</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222123500 +0800" stop="20261222125800 +0800">
-		<title lang="zh">艺术里的奥林匹克(4K)</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222125800 +0800" stop="20261222143000 +0800">
-		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 2</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222143000 +0800" stop="20261222153000 +0800">
-		<title lang="zh">2026年世界羽联世界巡回赛总决赛-2（4K）</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222153000 +0800" stop="20261222165500 +0800">
-		<title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 女子单人滑</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222165500 +0800" stop="20261222170000 +0800">
-		<title lang="zh">健身动起来</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222170000 +0800" stop="20261222180000 +0800">
-		<title lang="zh">2026/2027赛季短道速滑世界巡回赛-中国北京站1（4K）</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222180000 +0800" stop="20261222183000 +0800">
-		<title lang="zh">体育新闻</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222183000 +0800" stop="20261222193000 +0800">
-		<title lang="zh">实况录像-WTT总决赛2026 比赛 1</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222193000 +0800" stop="20261222213000 +0800">
-		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第17轮 (北京首钢 - 江苏肯帝亚)</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222213000 +0800" stop="20261222223500 +0800">
-		<title lang="zh">体育世界</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222223500 +0800" stop="20261222233500 +0800">
-		<title lang="zh">实况录像-华彩2026—CMG体育记忆 2</title>
-	</programme>
-	<programme channel="CCTV5" start="20261222233500 +0800" stop="20261223000500 +0800">
-		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 2</title>
-	</programme>
 	<programme channel="CCTV5" start="20261223000500 +0800" stop="20261223010600 +0800">
 		<title lang="zh">顶级赛事-围棋</title>
 	</programme>
@@ -600,66 +525,6 @@
 	<channel id="CCTV5+">
 		<display-name lang="zh">CCTV5+</display-name>
 	</channel>
-	<programme channel="CCTV5+" start="20261222003700 +0800" stop="20261222010700 +0800">
-		<title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 加拿大温哥华站 25分钟版</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222010700 +0800" stop="20261222023600 +0800">
-		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第10轮 辽宁本钢—广东东阳光</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222023600 +0800" stop="20261222040000 +0800">
-		<title lang="zh">国际足球赛场-26-27赛季英超联赛第13轮 曼城—利兹联（4K）</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222040000 +0800" stop="20261222053000 +0800">
-		<title lang="zh">2026年温布尔登网球锦标赛-女单半决赛（4K）</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222053000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 瑞士洛桑站</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222060000 +0800" stop="20261222073000 +0800">
-		<title lang="zh">实况录像-2026年世界田联钻石联赛 巴黎站</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222073000 +0800" stop="20261222083000 +0800">
-		<title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 中国站 2</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222083000 +0800" stop="20261222100000 +0800">
-		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 北京首钢—辽宁本钢</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222100000 +0800" stop="20261222110100 +0800">
-		<title lang="zh">2026年世界羽联世界巡回赛总决赛-2（4K）</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222110100 +0800" stop="20261222123100 +0800">
-		<title lang="zh">国际足球赛场-26-27赛季德甲联赛第14轮 勒沃库森—法兰克福（4K）</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222123100 +0800" stop="20261222140200 +0800">
-		<title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 冰舞</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222140200 +0800" stop="20261222150300 +0800">
-		<title lang="zh">实况录像-WTT总决赛2026 比赛 2</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222150300 +0800" stop="20261222160400 +0800">
-		<title lang="zh">2026/2027赛季短道速滑世界巡回赛-中国北京站2 (4K)</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222160400 +0800" stop="20261222163400 +0800">
-		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 中国香港站</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222163400 +0800" stop="20261222180400 +0800">
-		<title lang="zh">2026/2027意大利足球甲级联赛-第16轮（米兰—科莫）(4K)</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222180400 +0800" stop="20261222193400 +0800">
-		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 浙江稠州金租—山西汾酒</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222193400 +0800" stop="20261222203500 +0800">
-		<title lang="zh">实况录像-华彩2026—CMG体育记忆 1</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222203500 +0800" stop="20261222213600 +0800">
-		<title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 2</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222213600 +0800" stop="20261222230700 +0800">
-		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 2</title>
-	</programme>
-	<programme channel="CCTV5+" start="20261222230700 +0800" stop="20261223003700 +0800">
-		<title lang="zh">实况录像-2026年ATP年终总决赛 2</title>
-	</programme>
 	<programme channel="CCTV5+" start="20261223003700 +0800" stop="20261223010700 +0800">
 		<title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 加拿大蒙特利尔站 25分钟版</title>
 	</programme>
@@ -975,90 +840,6 @@
 	<channel id="CCTV9">
 		<display-name lang="zh">CCTV9</display-name>
 	</channel>
-	<programme channel="CCTV9" start="20261222003100 +0800" stop="20261222012700 +0800">
-		<title lang="zh">全景自然2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222012700 +0800" stop="20261222022300 +0800">
-		<title lang="zh">魅力万象2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222022300 +0800" stop="20261222025330 +0800">
-		<title lang="zh">活力·源2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222025330 +0800" stop="20261222035400 +0800">
-		<title lang="zh">特别呈现2026-358</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222035400 +0800" stop="20261222041100 +0800">
-		<title lang="zh">9视频2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222041100 +0800" stop="20261222044630 +0800">
-		<title lang="zh">活力·源2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222044630 +0800" stop="20261222054600 +0800">
-		<title lang="zh">故事中国2026-311</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222054600 +0800" stop="20261222064700 +0800">
-		<title lang="zh">全景自然2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222064700 +0800" stop="20261222074300 +0800">
-		<title lang="zh">魅力万象2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222074300 +0800" stop="20261222075930 +0800">
-		<title lang="zh">9视频2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222075930 +0800" stop="20261222083100 +0800">
-		<title lang="zh">活力·源2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222083100 +0800" stop="20261222092700 +0800">
-		<title lang="zh">特别呈现2026-358</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222092700 +0800" stop="20261222102600 +0800">
-		<title lang="zh">全景自然2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222102600 +0800" stop="20261222112400 +0800">
-		<title lang="zh">魅力万象2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222112400 +0800" stop="20261222122700 +0800">
-		<title lang="zh">寰宇视野2026-359</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222122700 +0800" stop="20261222133100 +0800">
-		<title lang="zh">特别呈现2026-358</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222133100 +0800" stop="20261222143000 +0800">
-		<title lang="zh">全景自然2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222143000 +0800" stop="20261222152800 +0800">
-		<title lang="zh">魅力万象2026-355</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222152800 +0800" stop="20261222162700 +0800">
-		<title lang="zh">故事中国2026-311</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222162700 +0800" stop="20261222172800 +0800">
-		<title lang="zh">寰宇视野2026-359</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222172800 +0800" stop="20261222182700 +0800">
-		<title lang="zh">全景自然2026-356</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222182700 +0800" stop="20261222192700 +0800">
-		<title lang="zh">魅力万象2026-356</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222192700 +0800" stop="20261222200000 +0800">
-		<title lang="zh">活力·源2026-356</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222200000 +0800" stop="20261222210000 +0800">
-		<title lang="zh">特别呈现2026-359</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222210000 +0800" stop="20261222220430 +0800">
-		<title lang="zh">寰宇视野2026-360</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222220430 +0800" stop="20261222230600 +0800">
-		<title lang="zh">故事中国2026-312</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222230600 +0800" stop="20261222232730 +0800">
-		<title lang="zh">9视频2026-356</title>
-	</programme>
-	<programme channel="CCTV9" start="20261222232730 +0800" stop="20261223003100 +0800">
-		<title lang="zh">寰宇视野2026-360</title>
-	</programme>
 	<programme channel="CCTV9" start="20261223003100 +0800" stop="20261223012700 +0800">
 		<title lang="zh">全景自然2026-356</title>
 	</programme>
@@ -1491,87 +1272,6 @@
 	<channel id="CCTV16">
 		<display-name lang="zh">CCTV16</display-name>
 	</channel>
-	<programme channel="CCTV16" start="20261222000500 +0800" stop="20261222010500 +0800">
-		<title lang="zh">奥林匹克典藏-北京奥运会跳水女子3米跳板决赛</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222010500 +0800" stop="20261222020500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季短道速滑世界巡回赛 韩国首尔站 1</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222020500 +0800" stop="20261222033000 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026年世界体操锦标赛 单项决赛1</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222033000 +0800" stop="20261222040000 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026年国际篮联三人篮球世界巡回赛 中国澳门站</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222040000 +0800" stop="20261222052500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季中国男子篮球职业联赛第15轮 山西汾酒—长白山恩都里</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222052500 +0800" stop="20261222055500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026年米兰科尔蒂纳冬奥会 高山滑雪女子滑降</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222055500 +0800" stop="20261222071500 +0800">
-		<title lang="zh">奥林匹克典藏-亚运篇 杭州亚运会  花样游泳集体项目</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222071500 +0800" stop="20261222084000 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季斯诺克英国锦标赛 2</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222084000 +0800" stop="20261222093000 +0800">
-		<title lang="zh">巴黎奥运会-射击男子50米步枪三姿决赛</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222093000 +0800" stop="20261222110000 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季花样滑冰大奖赛总决赛 双人滑</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222110000 +0800" stop="20261222120000 +0800">
-		<title lang="zh">奥林匹克典藏-2022年北京冬奥会 自由式滑雪男子空中技巧</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222120000 +0800" stop="20261222121700 +0800">
-		<title lang="zh">艺术里的奥林匹克2026-78</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222121700 +0800" stop="20261222131700 +0800">
-		<title lang="zh">奥林匹克典藏-巴黎奥运会 乒乓球混双决赛</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222131700 +0800" stop="20261222144200 +0800">
-		<title lang="zh">国际足球赛场-26-27赛季英超联赛第16轮 桑德兰—水晶宫</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222144200 +0800" stop="20261222154000 +0800">
-		<title lang="zh">米兰荣耀-单板滑雪男子坡面障碍技巧</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222154000 +0800" stop="20261222155500 +0800">
-		<title lang="zh">奥秘无穷-2026-39</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222155500 +0800" stop="20261222161500 +0800">
-		<title lang="zh">艺术里的奥林匹克2026-79</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222161500 +0800" stop="20261222171500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站 2</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222171500 +0800" stop="20261222181500 +0800">
-		<title lang="zh">2026/2027赛季自由式滑雪大跳台世界杯-北京站</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222181500 +0800" stop="20261222194000 +0800">
-		<title lang="zh">2026/2027意大利足球甲级联赛-第16轮（米兰—科莫）</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222194000 +0800" stop="20261222195500 +0800">
-		<title lang="zh">奥林匹克典藏-亚运篇 2026年亚运会 游泳男子4X100米混合泳接力决赛</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222195500 +0800" stop="20261222201000 +0800">
-		<title lang="zh">场•面-2026-42</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222201000 +0800" stop="20261222203000 +0800">
-		<title lang="zh">艺术里的奥林匹克2026-82</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222203000 +0800" stop="20261222212500 +0800">
-		<title lang="zh">奥林匹克典藏- 亚运篇 2026年亚运会 击剑女子重剑团体决赛 中国队-韩国队</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222212500 +0800" stop="20261222222500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-WTT总决赛2026 比赛 2</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222222500 +0800" stop="20261222235500 +0800">
-		<title lang="zh">实况录像（奥林匹克）-2026/2027赛季中国男子篮球职业联赛第16轮 北京首钢—辽宁本钢</title>
-	</programme>
-	<programme channel="CCTV16" start="20261222235500 +0800" stop="20261223003000 +0800">
-		<title lang="zh">奥林匹克典藏-2022年北京冬奥会 自由式滑雪女子空中技巧</title>
-	</programme>
 	<programme channel="CCTV16" start="20261223003000 +0800" stop="20261223013000 +0800">
 		<title lang="zh">2026/2027赛季单板滑雪大跳台世界杯-北京站</title>
 	</programme>
@@ -1980,123 +1680,1554 @@
 	<programme channel="CCTV16" start="20261228034500 +0800" stop="20261229000000 +0800">
 		<title lang="zh">奥林匹克典藏-巴黎奥运会 拳击女子75公斤级决赛</title>
 	</programme>
+	<channel id="亞洲新聞">
+		<display-name lang="zh">亞洲新聞</display-name>
+	</channel>
+	<programme channel="亞洲新聞" start="20261223000000 +0800" stop="20261223000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223000300 +0800" stop="20261223010000 +0800">
+		<title lang="zh">East Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223010000 +0800" stop="20261223020000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第1集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223020000 +0800" stop="20261223030000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223030000 +0800" stop="20261223040000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223040000 +0800" stop="20261223050000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223050000 +0800" stop="20261223060000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223060000 +0800" stop="20261223070000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223070000 +0800" stop="20261223100000 +0800">
+		<title lang="zh">Asia First</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223100000 +0800" stop="20261223110000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223110000 +0800" stop="20261223130000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223130000 +0800" stop="20261223140000 +0800">
+		<title lang="zh">Limitless S2 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223140000 +0800" stop="20261223160000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223160000 +0800" stop="20261223170000 +0800">
+		<title lang="zh">Insight 第29集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223170000 +0800" stop="20261223170200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223170200 +0800" stop="20261223180000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第1集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223180000 +0800" stop="20261223190000 +0800">
+		<title lang="zh">East Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223190000 +0800" stop="20261223200000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第2集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223200000 +0800" stop="20261223210000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223210000 +0800" stop="20261223220000 +0800">
+		<title lang="zh">Who's Driving Now? 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223220000 +0800" stop="20261223230000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261223230000 +0800" stop="20261224000000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224000000 +0800" stop="20261224000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224000300 +0800" stop="20261224010000 +0800">
+		<title lang="zh">East Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224010000 +0800" stop="20261224020000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第2集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224020000 +0800" stop="20261224030000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224030000 +0800" stop="20261224040000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第1集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224040000 +0800" stop="20261224050000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224050000 +0800" stop="20261224060000 +0800">
+		<title lang="zh">Who's Driving Now? 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224060000 +0800" stop="20261224070000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224070000 +0800" stop="20261224100000 +0800">
+		<title lang="zh">Asia First</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224100000 +0800" stop="20261224110000 +0800">
+		<title lang="zh">Who's Driving Now? 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224110000 +0800" stop="20261224130000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224130000 +0800" stop="20261224140000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224140000 +0800" stop="20261224160000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224160000 +0800" stop="20261224170000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224170000 +0800" stop="20261224170200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224170200 +0800" stop="20261224173000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224173000 +0800" stop="20261224180000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224180000 +0800" stop="20261224190000 +0800">
+		<title lang="zh">East Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224190000 +0800" stop="20261224200000 +0800">
+		<title lang="zh">Limitless S2 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224200000 +0800" stop="20261224210000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224210000 +0800" stop="20261224220000 +0800">
+		<title lang="zh">Insight 第6集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224220000 +0800" stop="20261224230000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261224230000 +0800" stop="20261225000000 +0800">
+		<title lang="zh">Who's Driving Now? 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225000000 +0800" stop="20261225000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225000300 +0800" stop="20261225010000 +0800">
+		<title lang="zh">East Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225010000 +0800" stop="20261225020000 +0800">
+		<title lang="zh">Limitless S2 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225020000 +0800" stop="20261225030000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225030000 +0800" stop="20261225040000 +0800">
+		<title lang="zh">Inside Out Asia: Village Super League 第2集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225040000 +0800" stop="20261225050000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225050000 +0800" stop="20261225060000 +0800">
+		<title lang="zh">Insight 第6集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225060000 +0800" stop="20261225070000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225070000 +0800" stop="20261225073000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225073000 +0800" stop="20261225080000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225080000 +0800" stop="20261225083000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225083000 +0800" stop="20261225090000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225090000 +0800" stop="20261225093000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225093000 +0800" stop="20261225100000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225100000 +0800" stop="20261225100200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225100200 +0800" stop="20261225110000 +0800">
+		<title lang="zh">Meet Me There 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225110000 +0800" stop="20261225113000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225113000 +0800" stop="20261225120000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225120000 +0800" stop="20261225123000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225123000 +0800" stop="20261225130000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225130000 +0800" stop="20261225130200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225130200 +0800" stop="20261225140000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225140000 +0800" stop="20261225143000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225143000 +0800" stop="20261225150000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225150000 +0800" stop="20261225153000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225153000 +0800" stop="20261225160000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225160000 +0800" stop="20261225160200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225160200 +0800" stop="20261225170000 +0800">
+		<title lang="zh">Meet Me There 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225170000 +0800" stop="20261225173000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225173000 +0800" stop="20261225180000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225180000 +0800" stop="20261225183000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225183000 +0800" stop="20261225190000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225190000 +0800" stop="20261225190200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225190200 +0800" stop="20261225200000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225200000 +0800" stop="20261225203000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225203000 +0800" stop="20261225210000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225210000 +0800" stop="20261225210200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225210200 +0800" stop="20261225220000 +0800">
+		<title lang="zh">Japan Hour 第51集 -Getting To Know Beautiful Japan </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225220000 +0800" stop="20261225223000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225223000 +0800" stop="20261225230000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225230000 +0800" stop="20261225230300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261225230300 +0800" stop="20261226000000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226000000 +0800" stop="20261226000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226000300 +0800" stop="20261226010000 +0800">
+		<title lang="zh">Meet Me There 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226010000 +0800" stop="20261226020000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226020000 +0800" stop="20261226023000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226023000 +0800" stop="20261226030000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226030000 +0800" stop="20261226040000 +0800">
+		<title lang="zh">Limitless S2 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226040000 +0800" stop="20261226043000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226043000 +0800" stop="20261226050000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226050000 +0800" stop="20261226060000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226060000 +0800" stop="20261226063000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226063000 +0800" stop="20261226070000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226070000 +0800" stop="20261226073000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226073000 +0800" stop="20261226080000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226080000 +0800" stop="20261226083000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226083000 +0800" stop="20261226090000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226090000 +0800" stop="20261226093000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226093000 +0800" stop="20261226100000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226100000 +0800" stop="20261226100200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226100200 +0800" stop="20261226110000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226110000 +0800" stop="20261226113000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226113000 +0800" stop="20261226120000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226120000 +0800" stop="20261226123000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226123000 +0800" stop="20261226130000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226130000 +0800" stop="20261226130200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226130200 +0800" stop="20261226140000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226140000 +0800" stop="20261226143000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226143000 +0800" stop="20261226150000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226150000 +0800" stop="20261226153000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226153000 +0800" stop="20261226160000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226160000 +0800" stop="20261226160200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226160200 +0800" stop="20261226170000 +0800">
+		<title lang="zh">Meet Me There 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226170000 +0800" stop="20261226173000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226173000 +0800" stop="20261226180000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226180000 +0800" stop="20261226183000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226183000 +0800" stop="20261226190000 +0800">
+		<title lang="zh">On The Red Dot 第29集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226190000 +0800" stop="20261226190200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226190200 +0800" stop="20261226200000 +0800">
+		<title lang="zh">Japan Hour 第52集 -Getting To Know Beautiful Japan </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226200000 +0800" stop="20261226203000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226203000 +0800" stop="20261226210000 +0800">
+		<title lang="zh">The New Locals S2 第5集 -I Came To Lisbon For 2 Days </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226210000 +0800" stop="20261226210200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226210200 +0800" stop="20261226220000 +0800">
+		<title lang="zh">Limitless S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226220000 +0800" stop="20261226223000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226223000 +0800" stop="20261226230000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226230000 +0800" stop="20261226230300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261226230300 +0800" stop="20261227000000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227000000 +0800" stop="20261227000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227000300 +0800" stop="20261227010000 +0800">
+		<title lang="zh">Meet Me There 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227010000 +0800" stop="20261227020000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227020000 +0800" stop="20261227023000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227023000 +0800" stop="20261227030000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227030000 +0800" stop="20261227040000 +0800">
+		<title lang="zh">Inside The Great ATM Heist 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227040000 +0800" stop="20261227043000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227043000 +0800" stop="20261227050000 +0800">
+		<title lang="zh">The New Locals S2 第5集 -I Came To Lisbon For 2 Days </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227050000 +0800" stop="20261227060000 +0800">
+		<title lang="zh">Limitless S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227060000 +0800" stop="20261227063000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227063000 +0800" stop="20261227070000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227070000 +0800" stop="20261227073000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227073000 +0800" stop="20261227080000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227080000 +0800" stop="20261227083000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227083000 +0800" stop="20261227090000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227090000 +0800" stop="20261227093000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227093000 +0800" stop="20261227100000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227100000 +0800" stop="20261227100200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227100200 +0800" stop="20261227110000 +0800">
+		<title lang="zh">Meet Me There 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227110000 +0800" stop="20261227113000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227113000 +0800" stop="20261227120000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227120000 +0800" stop="20261227123000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227123000 +0800" stop="20261227130000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227130000 +0800" stop="20261227130200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227130200 +0800" stop="20261227140000 +0800">
+		<title lang="zh">Japan Hour 第52集 -Getting To Know Beautiful Japan </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227140000 +0800" stop="20261227143000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227143000 +0800" stop="20261227150000 +0800">
+		<title lang="zh">The New Locals S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227150000 +0800" stop="20261227153000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227153000 +0800" stop="20261227160000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227160000 +0800" stop="20261227160200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227160200 +0800" stop="20261227170000 +0800">
+		<title lang="zh">Meet Me There 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227170000 +0800" stop="20261227173000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227173000 +0800" stop="20261227180000 +0800">
+		<title lang="zh">Cna Correspondent 第15集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227180000 +0800" stop="20261227183000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227183000 +0800" stop="20261227190000 +0800">
+		<title lang="zh">Talking Point 第30集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227190000 +0800" stop="20261227190200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227190200 +0800" stop="20261227200000 +0800">
+		<title lang="zh">Singapore Hour</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227200000 +0800" stop="20261227203000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227203000 +0800" stop="20261227210000 +0800">
+		<title lang="zh">The New Locals S2 第6集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227210000 +0800" stop="20261227210200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227210200 +0800" stop="20261227220000 +0800">
+		<title lang="zh">Limitless S2 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227220000 +0800" stop="20261227223000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227223000 +0800" stop="20261227230000 +0800">
+		<title lang="zh">Talking Point 第18集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227230000 +0800" stop="20261227230300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261227230300 +0800" stop="20261228000000 +0800">
+		<title lang="zh">Limitless S2 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228000000 +0800" stop="20261228000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228000300 +0800" stop="20261228010000 +0800">
+		<title lang="zh">Meet Me There 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228010000 +0800" stop="20261228020000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228020000 +0800" stop="20261228023000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228023000 +0800" stop="20261228030000 +0800">
+		<title lang="zh">Talking Point 第18集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228030000 +0800" stop="20261228033000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228033000 +0800" stop="20261228040000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228040000 +0800" stop="20261228043000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228043000 +0800" stop="20261228050000 +0800">
+		<title lang="zh">The New Locals S2 第6集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228050000 +0800" stop="20261228060000 +0800">
+		<title lang="zh">Limitless S2 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228060000 +0800" stop="20261228063000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228063000 +0800" stop="20261228070000 +0800">
+		<title lang="zh">Call Us Wunderkind 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228070000 +0800" stop="20261228073000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228073000 +0800" stop="20261228080000 +0800">
+		<title lang="zh">Talking Point 第18集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228080000 +0800" stop="20261228083000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228083000 +0800" stop="20261228090000 +0800">
+		<title lang="zh">Byte The Habit 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228090000 +0800" stop="20261228093000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228093000 +0800" stop="20261228100000 +0800">
+		<title lang="zh">In Search Of Heat S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228100000 +0800" stop="20261228100200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228100200 +0800" stop="20261228110000 +0800">
+		<title lang="zh">Meet Me There S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228110000 +0800" stop="20261228113000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228113000 +0800" stop="20261228120000 +0800">
+		<title lang="zh">Call Us Wunderkind 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228120000 +0800" stop="20261228123000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228123000 +0800" stop="20261228130000 +0800">
+		<title lang="zh">The New Locals S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228130000 +0800" stop="20261228130200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228130200 +0800" stop="20261228140000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第3集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228140000 +0800" stop="20261228143000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228143000 +0800" stop="20261228150000 +0800">
+		<title lang="zh">Talking Point 第18集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228150000 +0800" stop="20261228153000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228153000 +0800" stop="20261228160000 +0800">
+		<title lang="zh">Byte The Habit 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228160000 +0800" stop="20261228160200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228160200 +0800" stop="20261228170000 +0800">
+		<title lang="zh">Meet Me There S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228170000 +0800" stop="20261228173000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228173000 +0800" stop="20261228180000 +0800">
+		<title lang="zh">In Search Of Heat S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228180000 +0800" stop="20261228183000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228183000 +0800" stop="20261228190000 +0800">
+		<title lang="zh">Call Us Wunderkind 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228190000 +0800" stop="20261228190200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228190200 +0800" stop="20261228193000 +0800">
+		<title lang="zh">Sour, Salty &amp; Alive 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228193000 +0800" stop="20261228200000 +0800">
+		<title lang="zh">On The Red Dot 第30集</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228200000 +0800" stop="20261228203000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228203000 +0800" stop="20261228210000 +0800">
+		<title lang="zh">Resource Rebels 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228210000 +0800" stop="20261228210200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228210200 +0800" stop="20261228220000 +0800">
+		<title lang="zh">The Year Ahead 2027: World</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228220000 +0800" stop="20261228223000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228223000 +0800" stop="20261228230000 +0800">
+		<title lang="zh">In Search Of Heat S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228230000 +0800" stop="20261228230300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261228230300 +0800" stop="20261229000000 +0800">
+		<title lang="zh">Limitless S2 第5集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229000000 +0800" stop="20261229000300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229000300 +0800" stop="20261229010000 +0800">
+		<title lang="zh">Meet Me There S2 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229010000 +0800" stop="20261229020000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229020000 +0800" stop="20261229023000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229023000 +0800" stop="20261229030000 +0800">
+		<title lang="zh">Resource Rebels 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229030000 +0800" stop="20261229040000 +0800">
+		<title lang="zh">Insight 第6集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229040000 +0800" stop="20261229043000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229043000 +0800" stop="20261229050000 +0800">
+		<title lang="zh">Call Us Wunderkind 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229050000 +0800" stop="20261229060000 +0800">
+		<title lang="zh">The Year Ahead 2027: World</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229060000 +0800" stop="20261229063000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229063000 +0800" stop="20261229070000 +0800">
+		<title lang="zh">Call Us Wunderkind 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229070000 +0800" stop="20261229073000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229073000 +0800" stop="20261229080000 +0800">
+		<title lang="zh">Resource Rebels 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229080000 +0800" stop="20261229083000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229083000 +0800" stop="20261229090000 +0800">
+		<title lang="zh">Byte The Habit 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229090000 +0800" stop="20261229093000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229093000 +0800" stop="20261229100000 +0800">
+		<title lang="zh">In Search Of Heat S2 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229100000 +0800" stop="20261229100200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229100200 +0800" stop="20261229110000 +0800">
+		<title lang="zh">The Year Ahead 2027: World</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229110000 +0800" stop="20261229113000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229113000 +0800" stop="20261229120000 +0800">
+		<title lang="zh">Call Us Wunderkind 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229120000 +0800" stop="20261229123000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229123000 +0800" stop="20261229130000 +0800">
+		<title lang="zh">The New Locals S2 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229130000 +0800" stop="20261229130200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229130200 +0800" stop="20261229140000 +0800">
+		<title lang="zh">The Mark Of Empire: Kingdoms Of The Sea 第4集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229140000 +0800" stop="20261229143000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229143000 +0800" stop="20261229150000 +0800">
+		<title lang="zh">Resource Rebels 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229150000 +0800" stop="20261229153000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229153000 +0800" stop="20261229160000 +0800">
+		<title lang="zh">Byte The Habit 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229160000 +0800" stop="20261229160200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229160200 +0800" stop="20261229170000 +0800">
+		<title lang="zh">Who's Driving Now? 第1集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229170000 +0800" stop="20261229173000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229173000 +0800" stop="20261229180000 +0800">
+		<title lang="zh">In Search Of Heat S2 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229180000 +0800" stop="20261229183000 +0800">
+		<title lang="zh">Asia Now</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229183000 +0800" stop="20261229190000 +0800">
+		<title lang="zh">Call Us Wunderkind 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229190000 +0800" stop="20261229190200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229190200 +0800" stop="20261229200000 +0800">
+		<title lang="zh">Meet Me There S2 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229200000 +0800" stop="20261229203000 +0800">
+		<title lang="zh">Asia Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229203000 +0800" stop="20261229210000 +0800">
+		<title lang="zh">Resource Rebels 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229210000 +0800" stop="20261229210200 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229210200 +0800" stop="20261229220000 +0800">
+		<title lang="zh">The Year In Review 2026: Singapore</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229220000 +0800" stop="20261229223000 +0800">
+		<title lang="zh">Singapore Tonight</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229223000 +0800" stop="20261229230000 +0800">
+		<title lang="zh">In Search Of Heat S2 第2集 </title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229230000 +0800" stop="20261229230300 +0800">
+		<title lang="zh">Headline News</title>
+	</programme>
+	<programme channel="亞洲新聞" start="20261229230300 +0800" stop="20261230000000 +0800">
+		<title lang="zh">The Year Ahead 2027: World</title>
+	</programme>
+	<channel id="ViuTV">
+		<display-name lang="zh">ViuTV</display-name>
+	</channel>
+	<programme channel="ViuTV" start="20261223003000 +0800" stop="20261223010000 +0800">
+		<title lang="zh">Auntie妳好东南亚玩番转 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223010000 +0800" stop="20261223013000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1705集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223013000 +0800" stop="20261223023000 +0800">
+		<title lang="zh">闪亮的西瓜 第14集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223023000 +0800" stop="20261223030000 +0800">
+		<title lang="zh">深宵新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223030000 +0800" stop="20261223040000 +0800">
+		<title lang="zh">离婚解决组 第11集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223040000 +0800" stop="20261223042500 +0800">
+		<title lang="zh">晚吹 - 男人乱讲嘢 第62集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223042500 +0800" stop="20261223043000 +0800">
+		<title lang="zh">3 分钟热度 第1521集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223043000 +0800" stop="20261223050000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1705集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223050000 +0800" stop="20261223060000 +0800">
+		<title lang="zh">临江仙 第6集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223060000 +0800" stop="20261223090000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223090000 +0800" stop="20261223093000 +0800">
+		<title lang="zh">环保发现号 第87集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223093000 +0800" stop="20261223110000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223110000 +0800" stop="20261223113000 +0800">
+		<title lang="zh">中国海油呈献: 智富通 第651集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223113000 +0800" stop="20261223120000 +0800">
+		<title lang="zh">Amanda 游日取食经 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223120000 +0800" stop="20261223123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223123000 +0800" stop="20261223125500 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223125500 +0800" stop="20261223130000 +0800">
+		<title lang="zh">3 分钟热度 第1521集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223130000 +0800" stop="20261223133000 +0800">
+		<title lang="zh">给香港的情书 贰 第23集 -二胡演奏师 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223133000 +0800" stop="20261223140000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第369集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223140000 +0800" stop="20261223150000 +0800">
+		<title lang="zh">重组家庭 第14集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223150000 +0800" stop="20261223160000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223160000 +0800" stop="20261223163000 +0800">
+		<title lang="zh">捉捉迷你宝 第25集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223163000 +0800" stop="20261223170000 +0800">
+		<title lang="zh">城市小英雄 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223170000 +0800" stop="20261223173000 +0800">
+		<title lang="zh">熊熊帮帮团 4 第8集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223173000 +0800" stop="20261223180000 +0800">
+		<title lang="zh">双线运动人生 第72集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223180000 +0800" stop="20261223183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223183000 +0800" stop="20261223190000 +0800">
+		<title lang="zh">拜托老鹰5兄弟! 第29集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223190000 +0800" stop="20261223193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223193000 +0800" stop="20261223200000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第370集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223200000 +0800" stop="20261223203000 +0800">
+		<title lang="zh">煮题研习社 第59集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223203000 +0800" stop="20261223213000 +0800">
+		<title lang="zh">离婚解决组 第12集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223213000 +0800" stop="20261223223000 +0800">
+		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第7集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223223000 +0800" stop="20261223230000 +0800">
+		<title lang="zh">高质旅行再包胶 第8集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223230000 +0800" stop="20261223233000 +0800">
+		<title lang="zh">晚吹 - 空肚讲宵夜 第354集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261223233000 +0800" stop="20261223233500 +0800">
+		<title lang="zh">3 分钟热度 第1522集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261223233500 +0800" stop="20261224003000 +0800">
+		<title lang="zh">许我耀眼 第26集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224003000 +0800" stop="20261224010000 +0800">
+		<title lang="zh">Auntie妳好东南亚玩番转 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224010000 +0800" stop="20261224013000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224013000 +0800" stop="20261224023000 +0800">
+		<title lang="zh">闪亮的西瓜 第15集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224023000 +0800" stop="20261224030000 +0800">
+		<title lang="zh">深宵新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224030000 +0800" stop="20261224040000 +0800">
+		<title lang="zh">离婚解决组 第12集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224040000 +0800" stop="20261224042500 +0800">
+		<title lang="zh">晚吹 - 空肚讲宵夜 第354集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224042500 +0800" stop="20261224043000 +0800">
+		<title lang="zh">3 分钟热度 第1522集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224043000 +0800" stop="20261224050000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224050000 +0800" stop="20261224060000 +0800">
+		<title lang="zh">临江仙 第7集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224060000 +0800" stop="20261224090000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224090000 +0800" stop="20261224093000 +0800">
+		<title lang="zh">文艺志 第90集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224093000 +0800" stop="20261224110000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224110000 +0800" stop="20261224113000 +0800">
+		<title lang="zh">中国海油呈献: 智富通 第652集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224113000 +0800" stop="20261224120000 +0800">
+		<title lang="zh">Lyman 舞士道 第1集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224120000 +0800" stop="20261224123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224123000 +0800" stop="20261224125500 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1707集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224125500 +0800" stop="20261224130000 +0800">
+		<title lang="zh">3 分钟热度 第1522集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224130000 +0800" stop="20261224133000 +0800">
+		<title lang="zh">平行教室 第26集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224133000 +0800" stop="20261224140000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第370集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224140000 +0800" stop="20261224150000 +0800">
+		<title lang="zh">重组家庭 第15集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224150000 +0800" stop="20261224153000 +0800">
+		<title lang="zh">MIRROR Chef 第5集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224153000 +0800" stop="20261224160000 +0800">
+		<title lang="zh">MIRROR Chef 第6集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224160000 +0800" stop="20261224163000 +0800">
+		<title lang="zh">PJ Masks 5 第7集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224163000 +0800" stop="20261224170000 +0800">
+		<title lang="zh">奇妙熊宝宝: 解锁魔法 第20集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224170000 +0800" stop="20261224173000 +0800">
+		<title lang="zh">小马宝莉：小马国大小事 第8集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224173000 +0800" stop="20261224180000 +0800">
+		<title lang="zh">设计新态度 第78集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224180000 +0800" stop="20261224183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224183000 +0800" stop="20261224190000 +0800">
+		<title lang="zh">拜托老鹰5兄弟! 第30集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224190000 +0800" stop="20261224193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224193000 +0800" stop="20261224200000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第371集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224200000 +0800" stop="20261224203000 +0800">
+		<title lang="zh">煮题研习社 第60集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224203000 +0800" stop="20261224213000 +0800">
+		<title lang="zh">离婚解决组 第13集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224213000 +0800" stop="20261224223000 +0800">
+		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第8集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224223000 +0800" stop="20261224230000 +0800">
+		<title lang="zh">高质旅行再包胶 第9集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224230000 +0800" stop="20261224233000 +0800">
+		<title lang="zh">晚吹 - 讲玄 第32集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261224233000 +0800" stop="20261224233500 +0800">
+		<title lang="zh">3 分钟热度 第1523集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261224233500 +0800" stop="20261225003000 +0800">
+		<title lang="zh">许我耀眼 第27集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225003000 +0800" stop="20261225024500 +0800">
+		<title lang="zh">原谅他77次</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225024500 +0800" stop="20261225030000 +0800">
+		<title lang="zh">四镜大暴走 第13集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225030000 +0800" stop="20261225040000 +0800">
+		<title lang="zh">离婚解决组 第13集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225040000 +0800" stop="20261225042500 +0800">
+		<title lang="zh">晚吹 - 讲玄 第32集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225042500 +0800" stop="20261225043000 +0800">
+		<title lang="zh">3 分钟热度 第1523集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225043000 +0800" stop="20261225050000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1707集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225050000 +0800" stop="20261225060000 +0800">
+		<title lang="zh">临江仙 第8集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225060000 +0800" stop="20261225090000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225090000 +0800" stop="20261225093000 +0800">
+		<title lang="zh">国识商通 第190集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225093000 +0800" stop="20261225100000 +0800">
+		<title lang="zh">环保发现号 第88集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225100000 +0800" stop="20261225103000 +0800">
+		<title lang="zh">在绝版前放浪一次 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225103000 +0800" stop="20261225110000 +0800">
+		<title lang="zh">在绝版前放浪一次 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225110000 +0800" stop="20261225112500 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1708集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225112500 +0800" stop="20261225113000 +0800">
+		<title lang="zh">3 分钟热度 第1523集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225113000 +0800" stop="20261225120000 +0800">
+		<title lang="zh">Lyman 舞士道 第2集 -跳高/舞女神</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225120000 +0800" stop="20261225123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225123000 +0800" stop="20261225160000 +0800">
+		<title lang="zh">FWD富卫保险呈献: CHILL CLUB 推介榜年度推介 25/26</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225160000 +0800" stop="20261225163000 +0800">
+		<title lang="zh">PJ Masks 5 第8集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225163000 +0800" stop="20261225170000 +0800">
+		<title lang="zh">奇妙熊宝宝: 解锁魔法 第21集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225170000 +0800" stop="20261225173000 +0800">
+		<title lang="zh">小马宝莉：小马国大小事 第9集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225173000 +0800" stop="20261225180000 +0800">
+		<title lang="zh">2026环球大事回顾</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225180000 +0800" stop="20261225183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225183000 +0800" stop="20261225190000 +0800">
+		<title lang="zh">拜托老鹰5兄弟! 第31集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225190000 +0800" stop="20261225193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225193000 +0800" stop="20261225200000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第372集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225200000 +0800" stop="20261225203000 +0800">
+		<title lang="zh">煮题研习社 第61集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225203000 +0800" stop="20261225213000 +0800">
+		<title lang="zh">离婚解决组 第14集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225213000 +0800" stop="20261225223000 +0800">
+		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第9集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225223000 +0800" stop="20261225230000 +0800">
+		<title lang="zh">高质旅行再包胶 第10集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225230000 +0800" stop="20261225233000 +0800">
+		<title lang="zh">晚吹 - 总有一瓣喺左近 第470集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261225233000 +0800" stop="20261225233500 +0800">
+		<title lang="zh">3 分钟热度 第1524集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261225233500 +0800" stop="20261226003000 +0800">
+		<title lang="zh">许我耀眼 第28集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226003000 +0800" stop="20261226023000 +0800">
+		<title lang="zh">假冒女团</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226023000 +0800" stop="20261226030000 +0800">
+		<title lang="zh">深宵新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226030000 +0800" stop="20261226040000 +0800">
+		<title lang="zh">离婚解决组 第14集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226040000 +0800" stop="20261226042500 +0800">
+		<title lang="zh">晚吹 - 总有一瓣喺左近 第470集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226042500 +0800" stop="20261226043000 +0800">
+		<title lang="zh">3 分钟热度 第1524集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226043000 +0800" stop="20261226050000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1708集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226050000 +0800" stop="20261226060000 +0800">
+		<title lang="zh">临江仙 第9集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226060000 +0800" stop="20261226080000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226080000 +0800" stop="20261226083000 +0800">
+		<title lang="zh">嘥料 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226083000 +0800" stop="20261226090000 +0800">
+		<title lang="zh">One Day 约会实况 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226090000 +0800" stop="20261226113000 +0800">
+		<title lang="zh">NBA 常规赛 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226113000 +0800" stop="20261226120000 +0800">
+		<title lang="zh">Bandai 呈献: 超人狄奥 第23集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226120000 +0800" stop="20261226123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226123000 +0800" stop="20261226130000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 第336集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226130000 +0800" stop="20261226151500 +0800">
+		<title lang="zh">蜡笔小新剧场版：幽灵忍者珍风传</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226151500 +0800" stop="20261226153000 +0800">
+		<title lang="zh">四镜大暴走 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226153000 +0800" stop="20261226160000 +0800">
+		<title lang="zh">回忆守护队 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226160000 +0800" stop="20261226163000 +0800">
+		<title lang="zh">MM730 - 困兽斗 第36集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226163000 +0800" stop="20261226170000 +0800">
+		<title lang="zh">汤姆猫英雄小队：超能爆发 第11集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226170000 +0800" stop="20261226173000 +0800">
+		<title lang="zh">名侦探光之美少女！ 第39集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226173000 +0800" stop="20261226180000 +0800">
+		<title lang="zh">职人小学徒 第24集 -木艺导师 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226180000 +0800" stop="20261226183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226183000 +0800" stop="20261226190000 +0800">
+		<title lang="zh">大鸣大放 第1039集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226190000 +0800" stop="20261226193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226193000 +0800" stop="20261226200000 +0800">
+		<title lang="zh">生活小贴士 第16集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226200000 +0800" stop="20261226203000 +0800">
+		<title lang="zh">与父母「同行」 第10集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261226203000 +0800" stop="20261226230000 +0800">
+		<title lang="zh">嘉顿新年礼盒系列呈献 周六好戏势: 情书</title>
+	</programme>
+	<programme channel="ViuTV" start="20261226230000 +0800" stop="20261227000000 +0800">
+		<title lang="zh">拜托了冰箱 第43集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227000000 +0800" stop="20261227003000 +0800">
+		<title lang="zh">调教你男友 第12集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227003000 +0800" stop="20261227010000 +0800">
+		<title lang="zh">ERROR死脚胶千万巨蛋自作梦 第13集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227010000 +0800" stop="20261227034500 +0800">
+		<title lang="zh">勿说是推理</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227034500 +0800" stop="20261227040000 +0800">
+		<title lang="zh">四镜大暴走 第12集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227040000 +0800" stop="20261227043000 +0800">
+		<title lang="zh">平行教室 第26集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227043000 +0800" stop="20261227050000 +0800">
+		<title lang="zh">环保发现号 第88集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227050000 +0800" stop="20261227053000 +0800">
+		<title lang="zh">嘥料 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227053000 +0800" stop="20261227060000 +0800">
+		<title lang="zh">One Day 约会实况 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227060000 +0800" stop="20261227080000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227080000 +0800" stop="20261227083000 +0800">
+		<title lang="zh">中女唔易做 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227083000 +0800" stop="20261227090000 +0800">
+		<title lang="zh">银色下半场 第10集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227090000 +0800" stop="20261227093000 +0800">
+		<title lang="zh">双线运动人生 第72集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227093000 +0800" stop="20261227100000 +0800">
+		<title lang="zh">哈啰 小梅子 5 第7集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227100000 +0800" stop="20261227103000 +0800">
+		<title lang="zh">哈啰 小梅子 5 第8集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227103000 +0800" stop="20261227110000 +0800">
+		<title lang="zh">豆钉游学团 第7集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227110000 +0800" stop="20261227113000 +0800">
+		<title lang="zh">Bandai 呈献: 幪面超人 MY-TH 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227113000 +0800" stop="20261227120000 +0800">
+		<title lang="zh">声画合拍 9 第20集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227120000 +0800" stop="20261227123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227123000 +0800" stop="20261227130000 +0800">
+		<title lang="zh">日本仲可以咁玩 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227130000 +0800" stop="20261227140000 +0800">
+		<title lang="zh">公司逼我打篮球 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227140000 +0800" stop="20261227143000 +0800">
+		<title lang="zh">大力情人 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227143000 +0800" stop="20261227153000 +0800">
+		<title lang="zh">瀛知有密 第16集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227153000 +0800" stop="20261227160000 +0800">
+		<title lang="zh">夜粥先生几多点 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227160000 +0800" stop="20261227163000 +0800">
+		<title lang="zh">放浪美利坚 第6集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227163000 +0800" stop="20261227170000 +0800">
+		<title lang="zh">救援小英雄珀利 5 第7集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227170000 +0800" stop="20261227173000 +0800">
+		<title lang="zh">机甲猛斗2 第11集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227173000 +0800" stop="20261227180000 +0800">
+		<title lang="zh">放学玩啲咩 第42集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227180000 +0800" stop="20261227183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227183000 +0800" stop="20261227190000 +0800">
+		<title lang="zh">大鸣大放 第1040集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227190000 +0800" stop="20261227193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227193000 +0800" stop="20261227200000 +0800">
+		<title lang="zh">2026财经大事回顾</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227200000 +0800" stop="20261227203000 +0800">
+		<title lang="zh">印尼姐姐教路 第2集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227203000 +0800" stop="20261227213000 +0800">
+		<title lang="zh">DrGo One Wellness呈献: 我想身体健康 第152集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227213000 +0800" stop="20261227223000 +0800">
+		<title lang="zh">人类观察学 第82集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227223000 +0800" stop="20261227230000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 第337集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261227230000 +0800" stop="20261227233000 +0800">
+		<title lang="zh">蜡笔小新 第281集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261227233000 +0800" stop="20261228000000 +0800">
+		<title lang="zh">SPY×FAMILY间谍家家酒 第三季 第48集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228000000 +0800" stop="20261228010000 +0800">
+		<title lang="zh">选角 第14集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228010000 +0800" stop="20261228013000 +0800">
+		<title lang="zh">中女唔易做 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228013000 +0800" stop="20261228020000 +0800">
+		<title lang="zh">大力情人 第15集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228020000 +0800" stop="20261228023000 +0800">
+		<title lang="zh">夜粥先生几多点 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228023000 +0800" stop="20261228030000 +0800">
+		<title lang="zh">放浪美利坚 第6集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228030000 +0800" stop="20261228033000 +0800">
+		<title lang="zh">MM730 - 困兽斗 第36集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228033000 +0800" stop="20261228040000 +0800">
+		<title lang="zh">环保发现号 第88集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228040000 +0800" stop="20261228043000 +0800">
+		<title lang="zh">声画合拍 9 第20集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228043000 +0800" stop="20261228050000 +0800">
+		<title lang="zh">日本仲可以咁玩 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228050000 +0800" stop="20261228053000 +0800">
+		<title lang="zh">双线运动人生 第72集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228053000 +0800" stop="20261228060000 +0800">
+		<title lang="zh">设计新态度 第78集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228060000 +0800" stop="20261228090000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228090000 +0800" stop="20261228093000 +0800">
+		<title lang="zh">平行教室 第26集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228093000 +0800" stop="20261228110000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228110000 +0800" stop="20261228113000 +0800">
+		<title lang="zh">中国海油呈献: 智富通 第653集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228113000 +0800" stop="20261228120000 +0800">
+		<title lang="zh">Lyman 舞士道 第3集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228120000 +0800" stop="20261228123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228123000 +0800" stop="20261228125500 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1709集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228125500 +0800" stop="20261228130000 +0800">
+		<title lang="zh">3 分钟热度 第1524集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228130000 +0800" stop="20261228133000 +0800">
+		<title lang="zh">创文馆 第20集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228133000 +0800" stop="20261228140000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第372集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228140000 +0800" stop="20261228150000 +0800">
+		<title lang="zh">重组家庭 第16集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228150000 +0800" stop="20261228160000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228160000 +0800" stop="20261228163000 +0800">
+		<title lang="zh">捉捉迷你宝 第26集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228163000 +0800" stop="20261228170000 +0800">
+		<title lang="zh">城市小英雄 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228170000 +0800" stop="20261228173000 +0800">
+		<title lang="zh">熊熊帮帮团 4 第9集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228173000 +0800" stop="20261228180000 +0800">
+		<title lang="zh">2026财经大事回顾</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228180000 +0800" stop="20261228183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228183000 +0800" stop="20261228190000 +0800">
+		<title lang="zh">拜托老鹰5兄弟! 第32集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228190000 +0800" stop="20261228193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228193000 +0800" stop="20261228200000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第373集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228200000 +0800" stop="20261228203000 +0800">
+		<title lang="zh">煮题研习社 第62集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228203000 +0800" stop="20261228213000 +0800">
+		<title lang="zh">离婚解决组 第15集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228213000 +0800" stop="20261228223000 +0800">
+		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第10集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228223000 +0800" stop="20261228230000 +0800">
+		<title lang="zh">高质旅行再包胶 第11集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228230000 +0800" stop="20261228233000 +0800">
+		<title lang="zh">晚吹 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261228233000 +0800" stop="20261228233500 +0800">
+		<title lang="zh">3 分钟热度 第1525集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261228233500 +0800" stop="20261229003000 +0800">
+		<title lang="zh">许我耀眼 第29集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229003000 +0800" stop="20261229010000 +0800">
+		<title lang="zh">Auntie妳好东南亚玩番转 第5集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229010000 +0800" stop="20261229013000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1709集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229013000 +0800" stop="20261229023000 +0800">
+		<title lang="zh">闪亮的西瓜 第16集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229023000 +0800" stop="20261229030000 +0800">
+		<title lang="zh">深宵新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229030000 +0800" stop="20261229040000 +0800">
+		<title lang="zh">离婚解决组 第15集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229040000 +0800" stop="20261229042500 +0800">
+		<title lang="zh">晚吹 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229042500 +0800" stop="20261229043000 +0800">
+		<title lang="zh">3 分钟热度 第1525集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229043000 +0800" stop="20261229050000 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1709集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229050000 +0800" stop="20261229060000 +0800">
+		<title lang="zh">临江仙 第10集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229060000 +0800" stop="20261229090000 +0800">
+		<title lang="zh">早晨新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229090000 +0800" stop="20261229093000 +0800">
+		<title lang="zh">设计新态度 第78集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229093000 +0800" stop="20261229110000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229110000 +0800" stop="20261229113000 +0800">
+		<title lang="zh">中国海油呈献: 智富通 第654集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229113000 +0800" stop="20261229120000 +0800">
+		<title lang="zh">Lyman 舞士道 第4集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229120000 +0800" stop="20261229123000 +0800">
+		<title lang="zh">午间新闻</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229123000 +0800" stop="20261229125500 +0800">
+		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1710集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229125500 +0800" stop="20261229130000 +0800">
+		<title lang="zh">3 分钟热度 第1525集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229130000 +0800" stop="20261229133000 +0800">
+		<title lang="zh">文艺志 第91集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229133000 +0800" stop="20261229140000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第373集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229140000 +0800" stop="20261229150000 +0800">
+		<title lang="zh">重组家庭 第17集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229150000 +0800" stop="20261229160000 +0800">
+		<title lang="zh">交易时段</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229160000 +0800" stop="20261229163000 +0800">
+		<title lang="zh">捉捉迷你宝 第1集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229163000 +0800" stop="20261229170000 +0800">
+		<title lang="zh">城市小英雄 第5集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229170000 +0800" stop="20261229173000 +0800">
+		<title lang="zh">熊熊帮帮团 4 第10集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229173000 +0800" stop="20261229180000 +0800">
+		<title lang="zh">一周睇楼团 第311集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229180000 +0800" stop="20261229183000 +0800">
+		<title lang="zh">6点新闻报道 (手语新闻)</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229183000 +0800" stop="20261229190000 +0800">
+		<title lang="zh">拜托老鹰5兄弟! 第33集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229190000 +0800" stop="20261229193000 +0800">
+		<title lang="zh">7点新闻报道</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229193000 +0800" stop="20261229200000 +0800">
+		<title lang="zh">1010 呈献: 730 玩返转 第374集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229200000 +0800" stop="20261229203000 +0800">
+		<title lang="zh">煮题研习社 第63集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229203000 +0800" stop="20261229213000 +0800">
+		<title lang="zh">离婚解决组 第16集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229213000 +0800" stop="20261229223000 +0800">
+		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第11集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229223000 +0800" stop="20261229230000 +0800">
+		<title lang="zh">高质旅行再包胶 第12集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229230000 +0800" stop="20261229233000 +0800">
+		<title lang="zh">晚吹 - 男人乱讲嘢 第63集 </title>
+	</programme>
+	<programme channel="ViuTV" start="20261229233000 +0800" stop="20261229233500 +0800">
+		<title lang="zh">3 分钟热度 第1526集</title>
+	</programme>
+	<programme channel="ViuTV" start="20261229233500 +0800" stop="20261230000000 +0800">
+		<title lang="zh">许我耀眼 第30集</title>
+	</programme>
 	<channel id="TVB Plus">
 		<display-name lang="zh">TVB Plus</display-name>
 	</channel>
-	<programme channel="TVB Plus" start="20261222005000 +0800" stop="20261222011500 +0800">
-		<title lang="zh">美食新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222011500 +0800" stop="20261222014500 +0800">
-		<title lang="zh">娱乐新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222014500 +0800" stop="20261222023500 +0800">
-		<title lang="zh">天命之战[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222023500 +0800" stop="20261222030500 +0800">
-		<title lang="zh">那年花开月正圆#65[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222030500 +0800" stop="20261222033000 +0800">
-		<title lang="zh">那年花开月正圆#66[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222033000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">OT无限loop</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222060000 +0800" stop="20261222063000 +0800">
-		<title lang="zh">兄弟帮[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222063000 +0800" stop="20261222070000 +0800">
-		<title lang="zh">兄弟帮[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222070000 +0800" stop="20261222073000 +0800">
-		<title lang="zh">娱乐新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222073000 +0800" stop="20261222080000 +0800">
-		<title lang="zh">渝辣香辣[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222080000 +0800" stop="20261222083000 +0800">
-		<title lang="zh">美食新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222083000 +0800" stop="20261222090000 +0800">
-		<title lang="zh">自然系女子旅行[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222090000 +0800" stop="20261222100000 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222100000 +0800" stop="20261222101000 +0800">
-		<title lang="zh">致富证券特约:早市战报[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222101000 +0800" stop="20261222102000 +0800">
-		<title lang="zh">摩根大通特约 :通悉牛熊[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222102000 +0800" stop="20261222114000 +0800">
-		<title lang="zh">致富证券特约:早市战报[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222114000 +0800" stop="20261222121500 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222121500 +0800" stop="20261222124500 +0800">
-		<title lang="zh">那年花开月正圆#65[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222124500 +0800" stop="20261222131500 +0800">
-		<title lang="zh">那年花开月正圆#66[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222131500 +0800" stop="20261222134500 +0800">
-		<title lang="zh">美食新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222134500 +0800" stop="20261222141500 +0800">
-		<title lang="zh">东方表行 Take Your Time 呈献:我和牠的故事[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222141500 +0800" stop="20261222144500 +0800">
-		<title lang="zh">娱乐新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222144500 +0800" stop="20261222155000 +0800">
-		<title lang="zh">红色高踭鞋#66[粤/韩]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222155000 +0800" stop="20261222162000 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222162000 +0800" stop="20261222165500 +0800">
-		<title lang="zh">利嘉阁地产45周年真盘源特约 :今日有楼睇[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222165500 +0800" stop="20261222172500 +0800">
-		<title lang="zh">玩创台湾[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222172500 +0800" stop="20261222175500 +0800">
-		<title lang="zh">美食新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222175500 +0800" stop="20261222183000 +0800">
-		<title lang="zh">离地自由行[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222183000 +0800" stop="20261222190000 +0800">
-		<title lang="zh">自然系女子旅行[粤] 及 好嘢港多啲[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222190000 +0800" stop="20261222193000 +0800">
-		<title lang="zh">那年花开月正圆#67[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222193000 +0800" stop="20261222200000 +0800">
-		<title lang="zh">那年花开月正圆#68[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222200000 +0800" stop="20261222203000 +0800">
-		<title lang="zh">美食新闻报道[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222203000 +0800" stop="20261222210000 +0800">
-		<title lang="zh">渝辣香辣[粤/普]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222210000 +0800" stop="20261222213000 +0800">
-		<title lang="zh">娱乐新闻报道</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222213000 +0800" stop="20261222213500 +0800">
-		<title lang="zh">六合彩[粤][马会]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222213500 +0800" stop="20261222223000 +0800">
-		<title lang="zh">天命之战[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222223000 +0800" stop="20261222233000 +0800">
-		<title lang="zh">点剧成真：多功能老婆#20[粤]</title>
-	</programme>
-	<programme channel="TVB Plus" start="20261222233000 +0800" stop="20261223005000 +0800">
-		<title lang="zh">赛马预测[粤][马会]</title>
-	</programme>
 	<programme channel="TVB Plus" start="20261223005000 +0800" stop="20261223010000 +0800">
 		<title lang="zh">设计型空间[粤]</title>
 	</programme>
@@ -2733,117 +3864,105 @@
 	<programme channel="TVB Plus" start="20261228223000 +0800" stop="20261228233000 +0800">
 		<title lang="zh">点剧成真：多功能老婆#23[粤]</title>
 	</programme>
-	<programme channel="TVB Plus" start="20261228233000 +0800" stop="20261229000000 +0800">
+	<programme channel="TVB Plus" start="20261228233000 +0800" stop="20261229005000 +0800">
 		<title lang="zh">赛马预测[粤][马会]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229005000 +0800" stop="20261229011500 +0800">
+		<title lang="zh">美食新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229011500 +0800" stop="20261229014500 +0800">
+		<title lang="zh">娱乐新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229014500 +0800" stop="20261229023500 +0800">
+		<title lang="zh">天命之战[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229023500 +0800" stop="20261229030500 +0800">
+		<title lang="zh">那年花开月正圆#73[粤/普]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229030500 +0800" stop="20261229033000 +0800">
+		<title lang="zh">那年花开月正圆#74[粤/普]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229033000 +0800" stop="20261229060000 +0800">
+		<title lang="zh">OT无限loop</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229060000 +0800" stop="20261229063000 +0800">
+		<title lang="zh">兄弟帮[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229063000 +0800" stop="20261229070000 +0800">
+		<title lang="zh">兄弟帮[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229070000 +0800" stop="20261229073000 +0800">
+		<title lang="zh">娱乐新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229073000 +0800" stop="20261229080000 +0800">
+		<title lang="zh">渝辣香辣[粤/普]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229080000 +0800" stop="20261229083000 +0800">
+		<title lang="zh">美食新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229083000 +0800" stop="20261229090000 +0800">
+		<title lang="zh">自然系女子旅行[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229090000 +0800" stop="20261229100000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229100000 +0800" stop="20261229101000 +0800">
+		<title lang="zh">致富证券特约:早市战报[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229101000 +0800" stop="20261229102000 +0800">
+		<title lang="zh">摩根大通特约 :通悉牛熊[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229102000 +0800" stop="20261229114000 +0800">
+		<title lang="zh">致富证券特约:早市战报[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229114000 +0800" stop="20261229121500 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229121500 +0800" stop="20261229124500 +0800">
+		<title lang="zh">那年花开月正圆#73[粤/普]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229124500 +0800" stop="20261229131500 +0800">
+		<title lang="zh">那年花开月正圆#74[粤/普]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229131500 +0800" stop="20261229134500 +0800">
+		<title lang="zh">美食新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229134500 +0800" stop="20261229141500 +0800">
+		<title lang="zh">关注关注组[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229141500 +0800" stop="20261229144500 +0800">
+		<title lang="zh">娱乐新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229144500 +0800" stop="20261229155000 +0800">
+		<title lang="zh">红色高踭鞋#71[粤/韩][PG]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229155000 +0800" stop="20261229162000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229162000 +0800" stop="20261229165000 +0800">
+		<title lang="zh">利嘉阁地产45周年真盘源特约 :今日有楼睇[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229165000 +0800" stop="20261229172000 +0800">
+		<title lang="zh">台北101种玩法[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229172000 +0800" stop="20261229175000 +0800">
+		<title lang="zh">美食新闻报道[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229175000 +0800" stop="20261229182000 +0800">
+		<title lang="zh">背游南美的北边[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229182000 +0800" stop="20261229182500 +0800">
+		<title lang="zh">好嘢港多啲[粤]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229182500 +0800" stop="20261229230500 +0800">
+		<title lang="zh">赛马直击[粤/英][马会]</title>
+	</programme>
+	<programme channel="TVB Plus" start="20261229230500 +0800" stop="20261230000000 +0800">
+		<title lang="zh">镇乡之宝[粤/普]</title>
 	</programme>
 	<channel id="明珠台">
 		<display-name lang="zh">明珠台</display-name>
 	</channel>
-	<programme channel="明珠台" start="20261222001000 +0800" stop="20261222004000 +0800">
-		<title lang="zh">法国西岸滋味游[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222004000 +0800" stop="20261222012500 +0800">
-		<title lang="zh">中国24小时[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222012500 +0800" stop="20261222013000 +0800">
-		<title lang="zh">世界真细小[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222013000 +0800" stop="20261222020000 +0800">
-		<title lang="zh">金融概要[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222020000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">猫咪小夜曲</title>
-	</programme>
-	<programme channel="明珠台" start="20261222060000 +0800" stop="20261222070000 +0800">
-		<title lang="zh">金融概要[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222070000 +0800" stop="20261222073000 +0800">
-		<title lang="zh">新造电视[英/粤]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222073000 +0800" stop="20261222090000 +0800">
-		<title lang="zh">金融概要[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222090000 +0800" stop="20261222091500 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222091500 +0800" stop="20261222093000 +0800">
-		<title lang="zh">交易直播室[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222093000 +0800" stop="20261222095000 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222095000 +0800" stop="20261222100000 +0800">
-		<title lang="zh">财经快讯[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222100000 +0800" stop="20261222105000 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222105000 +0800" stop="20261222110000 +0800">
-		<title lang="zh">交易直播室[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222110000 +0800" stop="20261222120000 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222120000 +0800" stop="20261222130000 +0800">
-		<title lang="zh">CGTN环球瞭望[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222130000 +0800" stop="20261222133500 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222133500 +0800" stop="20261222134000 +0800">
-		<title lang="zh">交易直播室[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222134000 +0800" stop="20261222145500 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222145500 +0800" stop="20261222150000 +0800">
-		<title lang="zh">财经快讯[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222150000 +0800" stop="20261222153500 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222153500 +0800" stop="20261222154000 +0800">
-		<title lang="zh">交易直播室[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222154000 +0800" stop="20261222161500 +0800">
-		<title lang="zh">金融行情[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222161500 +0800" stop="20261222163000 +0800">
-		<title lang="zh">普通话新闻报道[普]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222163000 +0800" stop="20261222170000 +0800">
-		<title lang="zh">新造电视[英/粤]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222170000 +0800" stop="20261222173000 +0800">
-		<title lang="zh">暖心小象[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222173000 +0800" stop="20261222180000 +0800">
-		<title lang="zh">捉鬼小队[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222180000 +0800" stop="20261222190000 +0800">
-		<title lang="zh">细味文明[英/粤]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222190000 +0800" stop="20261222193000 +0800">
-		<title lang="zh">明珠杂志[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222193000 +0800" stop="20261222195500 +0800">
-		<title lang="zh">七点半新闻报道[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222195500 +0800" stop="20261222200000 +0800">
-		<title lang="zh">天气报告[英] 及 财经消息[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222200000 +0800" stop="20261222203000 +0800">
-		<title lang="zh">Mia Cucina by Towngas Lifestyle特约:清心直说[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222203000 +0800" stop="20261222213000 +0800">
-		<title lang="zh">绝色多瑙河[英]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222213000 +0800" stop="20261222235500 +0800">
-		<title lang="zh">奇妙圣诞精选:波西杰克森：神火之贼[英/粤][PG]</title>
-	</programme>
-	<programme channel="明珠台" start="20261222235500 +0800" stop="20261223001500 +0800">
-		<title lang="zh">晚间新闻[英]</title>
-	</programme>
 	<programme channel="明珠台" start="20261223001500 +0800" stop="20261223004500 +0800">
 		<title lang="zh">赛马预测[英][马会]</title>
 	</programme>
@@ -3429,1348 +4548,115 @@
 	<programme channel="明珠台" start="20261228232000 +0800" stop="20261228234000 +0800">
 		<title lang="zh">晚间新闻[英]</title>
 	</programme>
-	<programme channel="明珠台" start="20261228234000 +0800" stop="20261229000000 +0800">
+	<programme channel="明珠台" start="20261228234000 +0800" stop="20261229001000 +0800">
 		<title lang="zh">赛马预测[英][马会]</title>
 	</programme>
-	<channel id="亞洲新聞">
-		<display-name lang="zh">亞洲新聞</display-name>
-	</channel>
-	<programme channel="亞洲新聞" start="20261222000000 +0800" stop="20261222000300 +0800">
-		<title lang="zh">Headline News</title>
+	<programme channel="明珠台" start="20261229001000 +0800" stop="20261229004000 +0800">
+		<title lang="zh">中信银行(国际)呈献:2026财经大事回顾[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222000300 +0800" stop="20261222010000 +0800">
-		<title lang="zh">East Asia Tonight</title>
+	<programme channel="明珠台" start="20261229004000 +0800" stop="20261229012500 +0800">
+		<title lang="zh">中国24小时[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222010000 +0800" stop="20261222020000 +0800">
-		<title lang="zh">Singapore Hour</title>
+	<programme channel="明珠台" start="20261229012500 +0800" stop="20261229013000 +0800">
+		<title lang="zh">世界真细小[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222020000 +0800" stop="20261222030000 +0800">
-		<title lang="zh">Singapore Tonight</title>
+	<programme channel="明珠台" start="20261229013000 +0800" stop="20261229020000 +0800">
+		<title lang="zh">金融概要[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222030000 +0800" stop="20261222040000 +0800">
-		<title lang="zh">Insight</title>
+	<programme channel="明珠台" start="20261229020000 +0800" stop="20261229060000 +0800">
+		<title lang="zh">猫咪小夜曲</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222040000 +0800" stop="20261222050000 +0800">
-		<title lang="zh">Asia Tonight</title>
+	<programme channel="明珠台" start="20261229060000 +0800" stop="20261229070000 +0800">
+		<title lang="zh">金融概要[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222050000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">Limitless S2</title>
+	<programme channel="明珠台" start="20261229070000 +0800" stop="20261229073000 +0800">
+		<title lang="zh">新造电视[英/粤]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222060000 +0800" stop="20261222070000 +0800">
-		<title lang="zh">Singapore Tonight</title>
+	<programme channel="明珠台" start="20261229073000 +0800" stop="20261229090000 +0800">
+		<title lang="zh">金融概要[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222070000 +0800" stop="20261222100000 +0800">
-		<title lang="zh">Asia First</title>
+	<programme channel="明珠台" start="20261229090000 +0800" stop="20261229091500 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222100000 +0800" stop="20261222110000 +0800">
-		<title lang="zh">Limitless S2</title>
+	<programme channel="明珠台" start="20261229091500 +0800" stop="20261229093000 +0800">
+		<title lang="zh">交易直播室[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222110000 +0800" stop="20261222130000 +0800">
-		<title lang="zh">Asia Now</title>
+	<programme channel="明珠台" start="20261229093000 +0800" stop="20261229095000 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222130000 +0800" stop="20261222140000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
+	<programme channel="明珠台" start="20261229095000 +0800" stop="20261229100000 +0800">
+		<title lang="zh">财经快讯[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222140000 +0800" stop="20261222160000 +0800">
-		<title lang="zh">Asia Now</title>
+	<programme channel="明珠台" start="20261229100000 +0800" stop="20261229105000 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222160000 +0800" stop="20261222170000 +0800">
-		<title lang="zh">Beneath The Mountains Roar</title>
+	<programme channel="明珠台" start="20261229105000 +0800" stop="20261229110000 +0800">
+		<title lang="zh">交易直播室[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222170000 +0800" stop="20261222170200 +0800">
-		<title lang="zh">Headline News</title>
+	<programme channel="明珠台" start="20261229110000 +0800" stop="20261229120000 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222170200 +0800" stop="20261222180000 +0800">
-		<title lang="zh">Singapore Hour</title>
+	<programme channel="明珠台" start="20261229120000 +0800" stop="20261229130000 +0800">
+		<title lang="zh">CGTN环球瞭望[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222180000 +0800" stop="20261222190000 +0800">
-		<title lang="zh">East Asia Tonight</title>
+	<programme channel="明珠台" start="20261229130000 +0800" stop="20261229133500 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222190000 +0800" stop="20261222200000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
+	<programme channel="明珠台" start="20261229133500 +0800" stop="20261229134000 +0800">
+		<title lang="zh">交易直播室[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222200000 +0800" stop="20261222210000 +0800">
-		<title lang="zh">Asia Tonight</title>
+	<programme channel="明珠台" start="20261229134000 +0800" stop="20261229145500 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222210000 +0800" stop="20261222220000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
+	<programme channel="明珠台" start="20261229145500 +0800" stop="20261229150000 +0800">
+		<title lang="zh">财经快讯[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222220000 +0800" stop="20261222230000 +0800">
-		<title lang="zh">Singapore Tonight</title>
+	<programme channel="明珠台" start="20261229150000 +0800" stop="20261229153500 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261222230000 +0800" stop="20261223000000 +0800">
-		<title lang="zh">Limitless S2</title>
+	<programme channel="明珠台" start="20261229153500 +0800" stop="20261229154000 +0800">
+		<title lang="zh">交易直播室[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223000000 +0800" stop="20261223000300 +0800">
-		<title lang="zh">Headline News</title>
+	<programme channel="明珠台" start="20261229154000 +0800" stop="20261229161500 +0800">
+		<title lang="zh">金融行情[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223000300 +0800" stop="20261223010000 +0800">
-		<title lang="zh">East Asia Tonight</title>
+	<programme channel="明珠台" start="20261229161500 +0800" stop="20261229163000 +0800">
+		<title lang="zh">普通话新闻报道[普]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223010000 +0800" stop="20261223020000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
+	<programme channel="明珠台" start="20261229163000 +0800" stop="20261229170000 +0800">
+		<title lang="zh">新造电视[英/粤]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223020000 +0800" stop="20261223030000 +0800">
-		<title lang="zh">Singapore Tonight</title>
+	<programme channel="明珠台" start="20261229170000 +0800" stop="20261229173000 +0800">
+		<title lang="zh">芝麻街[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223030000 +0800" stop="20261223040000 +0800">
-		<title lang="zh">Singapore Hour</title>
+	<programme channel="明珠台" start="20261229173000 +0800" stop="20261229180000 +0800">
+		<title lang="zh">捉鬼小队[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223040000 +0800" stop="20261223050000 +0800">
-		<title lang="zh">Asia Tonight</title>
+	<programme channel="明珠台" start="20261229180000 +0800" stop="20261229190000 +0800">
+		<title lang="zh">细味文明[英/粤]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223050000 +0800" stop="20261223060000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
+	<programme channel="明珠台" start="20261229190000 +0800" stop="20261229193000 +0800">
+		<title lang="zh">中信银行(国际)呈献:2026财经大事回顾[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223060000 +0800" stop="20261223070000 +0800">
-		<title lang="zh">Singapore Tonight</title>
+	<programme channel="明珠台" start="20261229193000 +0800" stop="20261229195500 +0800">
+		<title lang="zh">七点半新闻报道[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223070000 +0800" stop="20261223100000 +0800">
-		<title lang="zh">Asia First</title>
+	<programme channel="明珠台" start="20261229195500 +0800" stop="20261229200000 +0800">
+		<title lang="zh">天气报告[英] 及 财经消息[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223100000 +0800" stop="20261223110000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
+	<programme channel="明珠台" start="20261229200000 +0800" stop="20261229203000 +0800">
+		<title lang="zh">Mia Cucina by Towngas Lifestyle特约:清心直说[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223110000 +0800" stop="20261223130000 +0800">
-		<title lang="zh">Asia Now</title>
+	<programme channel="明珠台" start="20261229203000 +0800" stop="20261229213000 +0800">
+		<title lang="zh">绝色多瑙河[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223130000 +0800" stop="20261223140000 +0800">
-		<title lang="zh">Limitless S2</title>
+	<programme channel="明珠台" start="20261229213000 +0800" stop="20261229233500 +0800">
+		<title lang="zh">明珠930:波西杰克森 妖魔之海[英][PG]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223140000 +0800" stop="20261223160000 +0800">
-		<title lang="zh">Asia Now</title>
+	<programme channel="明珠台" start="20261229233500 +0800" stop="20261229235500 +0800">
+		<title lang="zh">晚间新闻[英]</title>
 	</programme>
-	<programme channel="亞洲新聞" start="20261223160000 +0800" stop="20261223170000 +0800">
-		<title lang="zh">Insight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223170000 +0800" stop="20261223170200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223170200 +0800" stop="20261223180000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223180000 +0800" stop="20261223190000 +0800">
-		<title lang="zh">East Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223190000 +0800" stop="20261223200000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223200000 +0800" stop="20261223210000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223210000 +0800" stop="20261223220000 +0800">
-		<title lang="zh">Whos Driving Now?</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223220000 +0800" stop="20261223230000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261223230000 +0800" stop="20261224000000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224000000 +0800" stop="20261224000300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224000300 +0800" stop="20261224010000 +0800">
-		<title lang="zh">East Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224010000 +0800" stop="20261224020000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224020000 +0800" stop="20261224030000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224030000 +0800" stop="20261224040000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224040000 +0800" stop="20261224050000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224050000 +0800" stop="20261224060000 +0800">
-		<title lang="zh">Whos Driving Now?</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224060000 +0800" stop="20261224070000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224070000 +0800" stop="20261224100000 +0800">
-		<title lang="zh">Asia First</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224100000 +0800" stop="20261224110000 +0800">
-		<title lang="zh">Whos Driving Now?</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224110000 +0800" stop="20261224130000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224130000 +0800" stop="20261224140000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224140000 +0800" stop="20261224160000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224160000 +0800" stop="20261224170000 +0800">
-		<title lang="zh">Singapore Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224170000 +0800" stop="20261224170200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224170200 +0800" stop="20261224173000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224173000 +0800" stop="20261224180000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224180000 +0800" stop="20261224190000 +0800">
-		<title lang="zh">East Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224190000 +0800" stop="20261224200000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224200000 +0800" stop="20261224210000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224210000 +0800" stop="20261224220000 +0800">
-		<title lang="zh">Insight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224220000 +0800" stop="20261224230000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261224230000 +0800" stop="20261225000000 +0800">
-		<title lang="zh">Whos Driving Now?</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225000000 +0800" stop="20261225000300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225000300 +0800" stop="20261225010000 +0800">
-		<title lang="zh">East Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225010000 +0800" stop="20261225020000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225020000 +0800" stop="20261225030000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225030000 +0800" stop="20261225040000 +0800">
-		<title lang="zh">Inside Out Asia: Village Super League</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225040000 +0800" stop="20261225050000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225050000 +0800" stop="20261225060000 +0800">
-		<title lang="zh">Insight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225060000 +0800" stop="20261225070000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225070000 +0800" stop="20261225073000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225073000 +0800" stop="20261225080000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225080000 +0800" stop="20261225083000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225083000 +0800" stop="20261225090000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225090000 +0800" stop="20261225093000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225093000 +0800" stop="20261225100000 +0800">
-		<title lang="zh">CNA Correspondent</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225100000 +0800" stop="20261225100200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225100200 +0800" stop="20261225110000 +0800">
-		<title lang="zh">Meet Me There</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225110000 +0800" stop="20261225113000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225113000 +0800" stop="20261225120000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225120000 +0800" stop="20261225123000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225123000 +0800" stop="20261225130000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225130000 +0800" stop="20261225130200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225130200 +0800" stop="20261225140000 +0800">
-		<title lang="zh">The Mark of Empire: Kingdoms of the Sea</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225140000 +0800" stop="20261225143000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225143000 +0800" stop="20261225150000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225150000 +0800" stop="20261225153000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225153000 +0800" stop="20261225160000 +0800">
-		<title lang="zh">Sour, Salty  Alive</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225160000 +0800" stop="20261225160200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225160200 +0800" stop="20261225170000 +0800">
-		<title lang="zh">Meet Me There</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225170000 +0800" stop="20261225173000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225173000 +0800" stop="20261225180000 +0800">
-		<title lang="zh">CNA Correspondent</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225180000 +0800" stop="20261225183000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225183000 +0800" stop="20261225190000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225190000 +0800" stop="20261225190200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225190200 +0800" stop="20261225200000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225200000 +0800" stop="20261225203000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225203000 +0800" stop="20261225210000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225210000 +0800" stop="20261225210200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225210200 +0800" stop="20261225220000 +0800">
-		<title lang="zh">Japan Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225220000 +0800" stop="20261225223000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225223000 +0800" stop="20261225230000 +0800">
-		<title lang="zh">CNA Correspondent</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225230000 +0800" stop="20261225230300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261225230300 +0800" stop="20261226000000 +0800">
-		<title lang="zh">Singapore Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226000000 +0800" stop="20261226000300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226000300 +0800" stop="20261226010000 +0800">
-		<title lang="zh">Meet Me There</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226010000 +0800" stop="20261226020000 +0800">
-		<title lang="zh">The Mark of Empire: Kingdoms of the Sea</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226020000 +0800" stop="20261226023000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226023000 +0800" stop="20261226030000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226030000 +0800" stop="20261226040000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226040000 +0800" stop="20261226043000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226043000 +0800" stop="20261226050000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226050000 +0800" stop="20261226060000 +0800">
-		<title lang="zh">Singapore Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226060000 +0800" stop="20261226063000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226063000 +0800" stop="20261226070000 +0800">
-		<title lang="zh">Sour, Salty  Alive</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226070000 +0800" stop="20261226073000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226073000 +0800" stop="20261226080000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226080000 +0800" stop="20261226083000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226083000 +0800" stop="20261226090000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226090000 +0800" stop="20261226093000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226093000 +0800" stop="20261226100000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226100000 +0800" stop="20261226100200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226100200 +0800" stop="20261226110000 +0800">
-		<title lang="zh">Singapore Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226110000 +0800" stop="20261226113000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226113000 +0800" stop="20261226120000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226120000 +0800" stop="20261226123000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226123000 +0800" stop="20261226130000 +0800">
-		<title lang="zh">Sour, Salty  Alive</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226130000 +0800" stop="20261226130200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226130200 +0800" stop="20261226140000 +0800">
-		<title lang="zh">The Mark of Empire: Kingdoms of the Sea</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226140000 +0800" stop="20261226143000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226143000 +0800" stop="20261226150000 +0800">
-		<title lang="zh">CNA Correspondent</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226150000 +0800" stop="20261226153000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226153000 +0800" stop="20261226160000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226160000 +0800" stop="20261226160200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226160200 +0800" stop="20261226170000 +0800">
-		<title lang="zh">Meet Me There</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226170000 +0800" stop="20261226173000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226173000 +0800" stop="20261226180000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226180000 +0800" stop="20261226183000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226183000 +0800" stop="20261226190000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226190000 +0800" stop="20261226190200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226190200 +0800" stop="20261226200000 +0800">
-		<title lang="zh">Japan Hour</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226200000 +0800" stop="20261226203000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226203000 +0800" stop="20261226210000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226210000 +0800" stop="20261226210200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226210200 +0800" stop="20261226220000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226220000 +0800" stop="20261226223000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226223000 +0800" stop="20261226230000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226230000 +0800" stop="20261226230300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261226230300 +0800" stop="20261227000000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227000000 +0800" stop="20261227000300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227000300 +0800" stop="20261227010000 +0800">
-		<title lang="zh">Meet Me There</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227010000 +0800" stop="20261227020000 +0800">
-		<title lang="zh">The Mark of Empire: Kingdoms of the Sea</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227020000 +0800" stop="20261227023000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227023000 +0800" stop="20261227030000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227030000 +0800" stop="20261227040000 +0800">
-		<title lang="zh">Inside The Great ATM Heist</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227040000 +0800" stop="20261227043000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227043000 +0800" stop="20261227050000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261227050000 +0800" stop="20261228060000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228060000 +0800" stop="20261228063000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228063000 +0800" stop="20261228070000 +0800">
-		<title lang="zh">Call Us Wunderkind</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228070000 +0800" stop="20261228073000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228073000 +0800" stop="20261228080000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228080000 +0800" stop="20261228083000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228083000 +0800" stop="20261228090000 +0800">
-		<title lang="zh">Byte The Habit</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228090000 +0800" stop="20261228093000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228093000 +0800" stop="20261228100000 +0800">
-		<title lang="zh">In Search of Heat S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228100000 +0800" stop="20261228100200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228100200 +0800" stop="20261228110000 +0800">
-		<title lang="zh">Meet Me There S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228110000 +0800" stop="20261228113000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228113000 +0800" stop="20261228120000 +0800">
-		<title lang="zh">Call Us Wunderkind</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228120000 +0800" stop="20261228123000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228123000 +0800" stop="20261228130000 +0800">
-		<title lang="zh">The New Locals S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228130000 +0800" stop="20261228130200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228130200 +0800" stop="20261228140000 +0800">
-		<title lang="zh">The Mark of Empire: Kingdoms of the Sea</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228140000 +0800" stop="20261228143000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228143000 +0800" stop="20261228150000 +0800">
-		<title lang="zh">Talking Point</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228150000 +0800" stop="20261228153000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228153000 +0800" stop="20261228160000 +0800">
-		<title lang="zh">Byte The Habit</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228160000 +0800" stop="20261228160200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228160200 +0800" stop="20261228170000 +0800">
-		<title lang="zh">Meet Me There S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228170000 +0800" stop="20261228173000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228173000 +0800" stop="20261228180000 +0800">
-		<title lang="zh">In Search of Heat S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228180000 +0800" stop="20261228183000 +0800">
-		<title lang="zh">Asia Now</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228183000 +0800" stop="20261228190000 +0800">
-		<title lang="zh">Call Us Wunderkind</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228190000 +0800" stop="20261228190200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228190200 +0800" stop="20261228193000 +0800">
-		<title lang="zh">Sour, Salty  Alive</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228193000 +0800" stop="20261228200000 +0800">
-		<title lang="zh">On The Red Dot</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228200000 +0800" stop="20261228203000 +0800">
-		<title lang="zh">Asia Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228203000 +0800" stop="20261228210000 +0800">
-		<title lang="zh">Resource Rebels</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228210000 +0800" stop="20261228210200 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228210200 +0800" stop="20261228220000 +0800">
-		<title lang="zh">The Year Ahead 2027: World</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228220000 +0800" stop="20261228223000 +0800">
-		<title lang="zh">Singapore Tonight</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228223000 +0800" stop="20261228230000 +0800">
-		<title lang="zh">In Search of Heat S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228230000 +0800" stop="20261228230300 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261228230300 +0800" stop="20261229000000 +0800">
-		<title lang="zh">Limitless S2</title>
-	</programme>
-	<programme channel="亞洲新聞" start="20261229000000 +0800" stop="20261230000000 +0800">
-		<title lang="zh">Headline News</title>
-	</programme>
-	<channel id="ViuTV">
-		<display-name lang="zh">ViuTV</display-name>
-	</channel>
-	<programme channel="ViuTV" start="20261222003000 +0800" stop="20261222010000 +0800">
-		<title lang="zh">Auntie妳好东南亚玩番转 第2集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222010000 +0800" stop="20261222013000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1704集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222013000 +0800" stop="20261222023000 +0800">
-		<title lang="zh">闪亮的西瓜 第13集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222023000 +0800" stop="20261222030000 +0800">
-		<title lang="zh">深宵新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222030000 +0800" stop="20261222040000 +0800">
-		<title lang="zh">离婚解决组 第10集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222040000 +0800" stop="20261222042500 +0800">
-		<title lang="zh">晚吹 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222042500 +0800" stop="20261222043000 +0800">
-		<title lang="zh">3 分钟热度 第1520集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222043000 +0800" stop="20261222050000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1704集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222050000 +0800" stop="20261222060000 +0800">
-		<title lang="zh">临江仙 第5集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222060000 +0800" stop="20261222090000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222090000 +0800" stop="20261222093000 +0800">
-		<title lang="zh">设计新态度 第77集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222093000 +0800" stop="20261222110000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222110000 +0800" stop="20261222113000 +0800">
-		<title lang="zh">智富通 第650集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222113000 +0800" stop="20261222120000 +0800">
-		<title lang="zh">Amanda 游日取食经 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222120000 +0800" stop="20261222123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222123000 +0800" stop="20261222125500 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1705集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222125500 +0800" stop="20261222130000 +0800">
-		<title lang="zh">3 分钟热度 第1520集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222130000 +0800" stop="20261222133000 +0800">
-		<title lang="zh">文艺志 第90集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222133000 +0800" stop="20261222140000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第368集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222140000 +0800" stop="20261222150000 +0800">
-		<title lang="zh">重组家庭 第13集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222150000 +0800" stop="20261222160000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222160000 +0800" stop="20261222163000 +0800">
-		<title lang="zh">捉捉迷你宝 第24集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222163000 +0800" stop="20261222170000 +0800">
-		<title lang="zh">城市小英雄 第2集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222170000 +0800" stop="20261222173000 +0800">
-		<title lang="zh">熊熊帮帮团 4 第7集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222173000 +0800" stop="20261222180000 +0800">
-		<title lang="zh">一周睇楼团 第310集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222180000 +0800" stop="20261222183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222183000 +0800" stop="20261222190000 +0800">
-		<title lang="zh">拜托老鹰5兄弟! 第28集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222190000 +0800" stop="20261222193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222193000 +0800" stop="20261222200000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第369集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222200000 +0800" stop="20261222203000 +0800">
-		<title lang="zh">煮题研习社 第58集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222203000 +0800" stop="20261222213000 +0800">
-		<title lang="zh">离婚解决组 第11集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222213000 +0800" stop="20261222223000 +0800">
-		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第6集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222223000 +0800" stop="20261222230000 +0800">
-		<title lang="zh">高质旅行再包胶 第7集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222230000 +0800" stop="20261222233000 +0800">
-		<title lang="zh">晚吹 - 男人乱讲嘢 第62集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261222233000 +0800" stop="20261222233500 +0800">
-		<title lang="zh">3 分钟热度 第1521集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261222233500 +0800" stop="20261223003000 +0800">
-		<title lang="zh">许我耀眼 第25集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223003000 +0800" stop="20261223010000 +0800">
-		<title lang="zh">Auntie妳好东南亚玩番转 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223010000 +0800" stop="20261223013000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1705集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223013000 +0800" stop="20261223023000 +0800">
-		<title lang="zh">闪亮的西瓜 第14集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223023000 +0800" stop="20261223030000 +0800">
-		<title lang="zh">深宵新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223030000 +0800" stop="20261223040000 +0800">
-		<title lang="zh">离婚解决组 第11集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223040000 +0800" stop="20261223042500 +0800">
-		<title lang="zh">晚吹 - 男人乱讲嘢 第62集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223042500 +0800" stop="20261223043000 +0800">
-		<title lang="zh">3 分钟热度 第1521集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223043000 +0800" stop="20261223050000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1705集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223050000 +0800" stop="20261223060000 +0800">
-		<title lang="zh">临江仙 第6集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223060000 +0800" stop="20261223090000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223090000 +0800" stop="20261223093000 +0800">
-		<title lang="zh">环保发现号 第87集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223093000 +0800" stop="20261223110000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223110000 +0800" stop="20261223113000 +0800">
-		<title lang="zh">中国海油呈献: 智富通 第651集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223113000 +0800" stop="20261223120000 +0800">
-		<title lang="zh">Amanda 游日取食经 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223120000 +0800" stop="20261223123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223123000 +0800" stop="20261223125500 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223125500 +0800" stop="20261223130000 +0800">
-		<title lang="zh">3 分钟热度 第1521集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223130000 +0800" stop="20261223133000 +0800">
-		<title lang="zh">给香港的情书 贰 第23集 -二胡演奏师 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223133000 +0800" stop="20261223140000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第369集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223140000 +0800" stop="20261223150000 +0800">
-		<title lang="zh">重组家庭 第14集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223150000 +0800" stop="20261223160000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223160000 +0800" stop="20261223163000 +0800">
-		<title lang="zh">捉捉迷你宝 第25集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223163000 +0800" stop="20261223170000 +0800">
-		<title lang="zh">城市小英雄 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223170000 +0800" stop="20261223173000 +0800">
-		<title lang="zh">熊熊帮帮团 4 第8集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223173000 +0800" stop="20261223180000 +0800">
-		<title lang="zh">双线运动人生 第72集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223180000 +0800" stop="20261223183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223183000 +0800" stop="20261223190000 +0800">
-		<title lang="zh">拜托老鹰5兄弟! 第29集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223190000 +0800" stop="20261223193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223193000 +0800" stop="20261223200000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第370集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223200000 +0800" stop="20261223203000 +0800">
-		<title lang="zh">煮题研习社 第59集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223203000 +0800" stop="20261223213000 +0800">
-		<title lang="zh">离婚解决组 第12集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223213000 +0800" stop="20261223223000 +0800">
-		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第7集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223223000 +0800" stop="20261223230000 +0800">
-		<title lang="zh">高质旅行再包胶 第8集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223230000 +0800" stop="20261223233000 +0800">
-		<title lang="zh">晚吹 - 空肚讲宵夜 第354集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261223233000 +0800" stop="20261223233500 +0800">
-		<title lang="zh">3 分钟热度 第1522集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261223233500 +0800" stop="20261224003000 +0800">
-		<title lang="zh">许我耀眼 第26集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224003000 +0800" stop="20261224010000 +0800">
-		<title lang="zh">Auntie妳好东南亚玩番转 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224010000 +0800" stop="20261224013000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224013000 +0800" stop="20261224023000 +0800">
-		<title lang="zh">闪亮的西瓜 第15集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224023000 +0800" stop="20261224030000 +0800">
-		<title lang="zh">深宵新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224030000 +0800" stop="20261224040000 +0800">
-		<title lang="zh">离婚解决组 第12集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224040000 +0800" stop="20261224042500 +0800">
-		<title lang="zh">晚吹 - 空肚讲宵夜 第354集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224042500 +0800" stop="20261224043000 +0800">
-		<title lang="zh">3 分钟热度 第1522集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224043000 +0800" stop="20261224050000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1706集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224050000 +0800" stop="20261224060000 +0800">
-		<title lang="zh">临江仙 第7集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224060000 +0800" stop="20261224090000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224090000 +0800" stop="20261224093000 +0800">
-		<title lang="zh">文艺志 第90集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224093000 +0800" stop="20261224110000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224110000 +0800" stop="20261224113000 +0800">
-		<title lang="zh">中国海油呈献: 智富通 第652集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224113000 +0800" stop="20261224120000 +0800">
-		<title lang="zh">Lyman 舞士道 第1集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224120000 +0800" stop="20261224123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224123000 +0800" stop="20261224125500 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1707集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224125500 +0800" stop="20261224130000 +0800">
-		<title lang="zh">3 分钟热度 第1522集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224130000 +0800" stop="20261224133000 +0800">
-		<title lang="zh">平行教室 第26集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224133000 +0800" stop="20261224140000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第370集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224140000 +0800" stop="20261224150000 +0800">
-		<title lang="zh">重组家庭 第15集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224150000 +0800" stop="20261224153000 +0800">
-		<title lang="zh">MIRROR Chef 第5集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224153000 +0800" stop="20261224160000 +0800">
-		<title lang="zh">MIRROR Chef 第6集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224160000 +0800" stop="20261224163000 +0800">
-		<title lang="zh">PJ Masks 5 第7集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224163000 +0800" stop="20261224170000 +0800">
-		<title lang="zh">奇妙熊宝宝: 解锁魔法 第20集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224170000 +0800" stop="20261224173000 +0800">
-		<title lang="zh">小马宝莉：小马国大小事 第8集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224173000 +0800" stop="20261224180000 +0800">
-		<title lang="zh">设计新态度 第78集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224180000 +0800" stop="20261224183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224183000 +0800" stop="20261224190000 +0800">
-		<title lang="zh">拜托老鹰5兄弟! 第30集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224190000 +0800" stop="20261224193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224193000 +0800" stop="20261224200000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第371集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224200000 +0800" stop="20261224203000 +0800">
-		<title lang="zh">煮题研习社 第60集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224203000 +0800" stop="20261224213000 +0800">
-		<title lang="zh">离婚解决组 第13集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224213000 +0800" stop="20261224223000 +0800">
-		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第8集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224223000 +0800" stop="20261224230000 +0800">
-		<title lang="zh">高质旅行再包胶 第9集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224230000 +0800" stop="20261224233000 +0800">
-		<title lang="zh">晚吹 - 讲玄 第32集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261224233000 +0800" stop="20261224233500 +0800">
-		<title lang="zh">3 分钟热度 第1523集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261224233500 +0800" stop="20261225003000 +0800">
-		<title lang="zh">许我耀眼 第27集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225003000 +0800" stop="20261225024500 +0800">
-		<title lang="zh">原谅他77次</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225024500 +0800" stop="20261225030000 +0800">
-		<title lang="zh">四镜大暴走 第13集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225030000 +0800" stop="20261225040000 +0800">
-		<title lang="zh">离婚解决组 第13集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225040000 +0800" stop="20261225042500 +0800">
-		<title lang="zh">晚吹 - 讲玄 第32集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225042500 +0800" stop="20261225043000 +0800">
-		<title lang="zh">3 分钟热度 第1523集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225043000 +0800" stop="20261225050000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1707集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225050000 +0800" stop="20261225060000 +0800">
-		<title lang="zh">临江仙 第8集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225060000 +0800" stop="20261225090000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225090000 +0800" stop="20261225093000 +0800">
-		<title lang="zh">国识商通 第190集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225093000 +0800" stop="20261225100000 +0800">
-		<title lang="zh">环保发现号 第88集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225100000 +0800" stop="20261225103000 +0800">
-		<title lang="zh">在绝版前放浪一次 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225103000 +0800" stop="20261225110000 +0800">
-		<title lang="zh">在绝版前放浪一次 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225110000 +0800" stop="20261225112500 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1708集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225112500 +0800" stop="20261225113000 +0800">
-		<title lang="zh">3 分钟热度 第1523集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225113000 +0800" stop="20261225120000 +0800">
-		<title lang="zh">Lyman 舞士道 第2集 -跳高/舞女神</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225120000 +0800" stop="20261225123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225123000 +0800" stop="20261225160000 +0800">
-		<title lang="zh">FWD富卫保险呈献: CHILL CLUB 推介榜年度推介 25/26</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225160000 +0800" stop="20261225163000 +0800">
-		<title lang="zh">PJ Masks 5 第8集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225163000 +0800" stop="20261225170000 +0800">
-		<title lang="zh">奇妙熊宝宝: 解锁魔法 第21集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225170000 +0800" stop="20261225173000 +0800">
-		<title lang="zh">小马宝莉：小马国大小事 第9集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225173000 +0800" stop="20261225180000 +0800">
-		<title lang="zh">2026环球大事回顾</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225180000 +0800" stop="20261225183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225183000 +0800" stop="20261225190000 +0800">
-		<title lang="zh">拜托老鹰5兄弟! 第31集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225190000 +0800" stop="20261225193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225193000 +0800" stop="20261225200000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第372集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225200000 +0800" stop="20261225203000 +0800">
-		<title lang="zh">煮题研习社 第61集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225203000 +0800" stop="20261225213000 +0800">
-		<title lang="zh">离婚解决组 第14集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225213000 +0800" stop="20261225223000 +0800">
-		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第9集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225223000 +0800" stop="20261225230000 +0800">
-		<title lang="zh">高质旅行再包胶 第10集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225230000 +0800" stop="20261225233000 +0800">
-		<title lang="zh">晚吹 - 总有一瓣喺左近 第470集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261225233000 +0800" stop="20261225233500 +0800">
-		<title lang="zh">3 分钟热度 第1524集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261225233500 +0800" stop="20261226003000 +0800">
-		<title lang="zh">许我耀眼 第28集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226003000 +0800" stop="20261226023000 +0800">
-		<title lang="zh">假冒女团</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226023000 +0800" stop="20261226030000 +0800">
-		<title lang="zh">深宵新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226030000 +0800" stop="20261226040000 +0800">
-		<title lang="zh">离婚解决组 第14集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226040000 +0800" stop="20261226042500 +0800">
-		<title lang="zh">晚吹 - 总有一瓣喺左近 第470集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226042500 +0800" stop="20261226043000 +0800">
-		<title lang="zh">3 分钟热度 第1524集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226043000 +0800" stop="20261226050000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1708集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226050000 +0800" stop="20261226060000 +0800">
-		<title lang="zh">临江仙 第9集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226060000 +0800" stop="20261226080000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226080000 +0800" stop="20261226083000 +0800">
-		<title lang="zh">嘥料 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226083000 +0800" stop="20261226090000 +0800">
-		<title lang="zh">One Day 约会实况 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226090000 +0800" stop="20261226113000 +0800">
-		<title lang="zh">NBA 常规赛 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226113000 +0800" stop="20261226120000 +0800">
-		<title lang="zh">Bandai 呈献: 超人狄奥 第23集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226120000 +0800" stop="20261226123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226123000 +0800" stop="20261226130000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 第336集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226130000 +0800" stop="20261226151500 +0800">
-		<title lang="zh">蜡笔小新剧场版：幽灵忍者珍风传</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226151500 +0800" stop="20261226153000 +0800">
-		<title lang="zh">四镜大暴走 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226153000 +0800" stop="20261226160000 +0800">
-		<title lang="zh">回忆守护队 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226160000 +0800" stop="20261226163000 +0800">
-		<title lang="zh">MM730 - 困兽斗 第36集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226163000 +0800" stop="20261226170000 +0800">
-		<title lang="zh">汤姆猫英雄小队：超能爆发 第11集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226170000 +0800" stop="20261226173000 +0800">
-		<title lang="zh">名侦探光之美少女！ 第39集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226173000 +0800" stop="20261226180000 +0800">
-		<title lang="zh">职人小学徒 第24集 -木艺导师 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226180000 +0800" stop="20261226183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226183000 +0800" stop="20261226190000 +0800">
-		<title lang="zh">大鸣大放 第1039集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226190000 +0800" stop="20261226193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226193000 +0800" stop="20261226200000 +0800">
-		<title lang="zh">生活小贴士 第16集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226200000 +0800" stop="20261226203000 +0800">
-		<title lang="zh">与父母「同行」 第10集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261226203000 +0800" stop="20261226230000 +0800">
-		<title lang="zh">嘉顿新年礼盒系列呈献 周六好戏势: 情书</title>
-	</programme>
-	<programme channel="ViuTV" start="20261226230000 +0800" stop="20261227000000 +0800">
-		<title lang="zh">拜托了冰箱 第43集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227000000 +0800" stop="20261227003000 +0800">
-		<title lang="zh">调教你男友 第12集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227003000 +0800" stop="20261227010000 +0800">
-		<title lang="zh">ERROR死脚胶千万巨蛋自作梦 第13集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227010000 +0800" stop="20261227034500 +0800">
-		<title lang="zh">勿说是推理</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227034500 +0800" stop="20261227040000 +0800">
-		<title lang="zh">四镜大暴走 第12集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227040000 +0800" stop="20261227043000 +0800">
-		<title lang="zh">平行教室 第26集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227043000 +0800" stop="20261227050000 +0800">
-		<title lang="zh">环保发现号 第88集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227050000 +0800" stop="20261227053000 +0800">
-		<title lang="zh">嘥料 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227053000 +0800" stop="20261227060000 +0800">
-		<title lang="zh">One Day 约会实况 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227060000 +0800" stop="20261227080000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227080000 +0800" stop="20261227083000 +0800">
-		<title lang="zh">中女唔易做 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227083000 +0800" stop="20261227090000 +0800">
-		<title lang="zh">银色下半场 第10集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227090000 +0800" stop="20261227093000 +0800">
-		<title lang="zh">双线运动人生 第72集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227093000 +0800" stop="20261227100000 +0800">
-		<title lang="zh">哈啰 小梅子 5 第7集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227100000 +0800" stop="20261227103000 +0800">
-		<title lang="zh">哈啰 小梅子 5 第8集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227103000 +0800" stop="20261227110000 +0800">
-		<title lang="zh">豆钉游学团 第7集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227110000 +0800" stop="20261227113000 +0800">
-		<title lang="zh">Bandai 呈献: 幪面超人 MY-TH 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227113000 +0800" stop="20261227120000 +0800">
-		<title lang="zh">声画合拍 9 第20集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227120000 +0800" stop="20261227123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227123000 +0800" stop="20261227130000 +0800">
-		<title lang="zh">日本仲可以咁玩 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227130000 +0800" stop="20261227140000 +0800">
-		<title lang="zh">公司逼我打篮球 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227140000 +0800" stop="20261227143000 +0800">
-		<title lang="zh">大力情人 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227143000 +0800" stop="20261227153000 +0800">
-		<title lang="zh">瀛知有密 第16集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227153000 +0800" stop="20261227160000 +0800">
-		<title lang="zh">夜粥先生几多点 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227160000 +0800" stop="20261227163000 +0800">
-		<title lang="zh">放浪美利坚 第6集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227163000 +0800" stop="20261227170000 +0800">
-		<title lang="zh">救援小英雄珀利 5 第7集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227170000 +0800" stop="20261227173000 +0800">
-		<title lang="zh">机甲猛斗2 第11集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227173000 +0800" stop="20261227180000 +0800">
-		<title lang="zh">放学玩啲咩 第42集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227180000 +0800" stop="20261227183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227183000 +0800" stop="20261227190000 +0800">
-		<title lang="zh">大鸣大放 第1040集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227190000 +0800" stop="20261227193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227193000 +0800" stop="20261227200000 +0800">
-		<title lang="zh">2026财经大事回顾</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227200000 +0800" stop="20261227203000 +0800">
-		<title lang="zh">印尼姐姐教路 第2集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227203000 +0800" stop="20261227213000 +0800">
-		<title lang="zh">DrGo One Wellness呈献: 我想身体健康 第152集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227213000 +0800" stop="20261227223000 +0800">
-		<title lang="zh">人类观察学 第82集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227223000 +0800" stop="20261227230000 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 第337集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261227230000 +0800" stop="20261227233000 +0800">
-		<title lang="zh">蜡笔小新 第281集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261227233000 +0800" stop="20261228000000 +0800">
-		<title lang="zh">SPY×FAMILY间谍家家酒 第三季 第48集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228000000 +0800" stop="20261228010000 +0800">
-		<title lang="zh">选角 第14集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228010000 +0800" stop="20261228013000 +0800">
-		<title lang="zh">中女唔易做 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228013000 +0800" stop="20261228020000 +0800">
-		<title lang="zh">大力情人 第15集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228020000 +0800" stop="20261228023000 +0800">
-		<title lang="zh">夜粥先生几多点 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228023000 +0800" stop="20261228030000 +0800">
-		<title lang="zh">放浪美利坚 第6集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228030000 +0800" stop="20261228033000 +0800">
-		<title lang="zh">MM730 - 困兽斗 第36集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228033000 +0800" stop="20261228040000 +0800">
-		<title lang="zh">环保发现号 第88集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228040000 +0800" stop="20261228043000 +0800">
-		<title lang="zh">声画合拍 9 第20集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228043000 +0800" stop="20261228050000 +0800">
-		<title lang="zh">日本仲可以咁玩 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228050000 +0800" stop="20261228053000 +0800">
-		<title lang="zh">双线运动人生 第72集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228053000 +0800" stop="20261228060000 +0800">
-		<title lang="zh">设计新态度 第78集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228060000 +0800" stop="20261228090000 +0800">
-		<title lang="zh">早晨新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228090000 +0800" stop="20261228093000 +0800">
-		<title lang="zh">平行教室 第26集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228093000 +0800" stop="20261228110000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228110000 +0800" stop="20261228113000 +0800">
-		<title lang="zh">中国海油呈献: 智富通 第653集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228113000 +0800" stop="20261228120000 +0800">
-		<title lang="zh">Lyman 舞士道 第3集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228120000 +0800" stop="20261228123000 +0800">
-		<title lang="zh">午间新闻</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228123000 +0800" stop="20261228125500 +0800">
-		<title lang="zh">FWD 富卫保险呈献: CHILL CLUB 推介 第1709集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228125500 +0800" stop="20261228130000 +0800">
-		<title lang="zh">3 分钟热度 第1524集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228130000 +0800" stop="20261228133000 +0800">
-		<title lang="zh">创文馆 第20集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228133000 +0800" stop="20261228140000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第372集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228140000 +0800" stop="20261228150000 +0800">
-		<title lang="zh">重组家庭 第16集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228150000 +0800" stop="20261228160000 +0800">
-		<title lang="zh">交易时段</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228160000 +0800" stop="20261228163000 +0800">
-		<title lang="zh">捉捉迷你宝 第26集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228163000 +0800" stop="20261228170000 +0800">
-		<title lang="zh">城市小英雄 第4集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228170000 +0800" stop="20261228173000 +0800">
-		<title lang="zh">熊熊帮帮团 4 第9集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228173000 +0800" stop="20261228180000 +0800">
-		<title lang="zh">2026财经大事回顾</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228180000 +0800" stop="20261228183000 +0800">
-		<title lang="zh">6点新闻报道 (手语新闻)</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228183000 +0800" stop="20261228190000 +0800">
-		<title lang="zh">拜托老鹰5兄弟! 第32集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228190000 +0800" stop="20261228193000 +0800">
-		<title lang="zh">7点新闻报道</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228193000 +0800" stop="20261228200000 +0800">
-		<title lang="zh">1010 呈献: 730 玩返转 第373集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228200000 +0800" stop="20261228203000 +0800">
-		<title lang="zh">煮题研习社 第62集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228203000 +0800" stop="20261228213000 +0800">
-		<title lang="zh">离婚解决组 第15集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228213000 +0800" stop="20261228223000 +0800">
-		<title lang="zh">UA 亚洲联合财务呈献: 悠长假期 第10集 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228223000 +0800" stop="20261228230000 +0800">
-		<title lang="zh">高质旅行再包胶 第11集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228230000 +0800" stop="20261228233000 +0800">
-		<title lang="zh">晚吹 </title>
-	</programme>
-	<programme channel="ViuTV" start="20261228233000 +0800" stop="20261228233500 +0800">
-		<title lang="zh">3 分钟热度 第1525集</title>
-	</programme>
-	<programme channel="ViuTV" start="20261228233500 +0800" stop="20261229000000 +0800">
-		<title lang="zh">许我耀眼 第29集</title>
+	<programme channel="明珠台" start="20261229235500 +0800" stop="20261230000000 +0800">
+		<title lang="zh">Mia Cucina by Towngas Lifestyle特约:清心直说[英]</title>
 	</programme>
 </tv>
